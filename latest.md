@@ -1,13 +1,15 @@
-# China State APT Campaign Snapshot — 2026-11-28 UTC
+# China State APT Campaign Snapshot — 2026-11-29 UTC
 
 ## 수집 상태
-- 페치 성공: [GTIG 블로그 목록 페이지](https://cloud.google.com/blog/topics/threat-intelligence)(신규 게시물 확인용 — 2026-11-16 AI Threat Tracker/2026-11-19 ARMORY CASTLE vSphere 이후 중국 연계 신규 글 없음 확인); [Microsoft Security Blog 목록 페이지](https://www.microsoft.com/en-us/security/blog/)(신규 게시물 확인용 — 2026-11-25 ARTEX 방어자 가이드 이후 중국/Typhoon 연계 신규 글 없음 확인)
-- 페치 차단(ENOTFOUND): www.imda.gov.sg(Autumn Dragon 원문 PDF, 신규 시도), www.techrepublic.com(WARP PANDA 재보도, 신규 시도)
+- 페치 성공: [GTIG — Disrupting the GRIDTIDE Global Cyber Espionage Campaign](https://cloud.google.com/blog/topics/threat-intelligence/disrupting-gridtide-global-espionage-campaign)(재확인, 2026-02-25); [GTIG — Deception in Depth(UNC6384/Mustang Panda)](https://cloud.google.com/blog/topics/threat-intelligence/prc-nexus-espionage-targets-diplomats)(재확인, 2025-08-25); [GTIG AI Threat Tracker: Agentic Threat Activity Crosses a Significant Threshold](https://cloud.google.com/blog/topics/threat-intelligence/agentic-threat-activity-crosses-a-significant-threshold)(재확인, 2026-11-16); [GTIG — Beyond the Battlefield: Threats to the Defense Industrial Base](https://cloud.google.com/blog/topics/threat-intelligence/threats-to-defense-industrial-base)(재확인, 2026-02-10); [GTIG — BRICKSTORM Espionage Campaign](https://cloud.google.com/blog/topics/threat-intelligence/brickstorm-espionage-campaign)(재확인, 2025-09-24); [GTIG 블로그 목록 페이지](https://cloud.google.com/blog/topics/threat-intelligence)(신규 게시물 확인용); [Microsoft Security Blog 목록 페이지](https://www.microsoft.com/en-us/security/blog/)(신규 게시물 확인용 — 2026-11-25 ARTEX 방어자 가이드 이후 신규 게시물 없음 확인)
+- 페치 차단(ENOTFOUND): www.ic3.gov(QTFY 권고 원문, 신규 시도), www.darktrace.com(Twill Typhoon 태국 왕실경찰 캠페인, 신규 시도), www.bleepingcomputer.com(Volt Typhoon 봇넷 재구축 보도, 신규 시도)
 - 검증된 IOC: 신규 0개(누적 도메인 35·IP 42, 변동 없음) / 미검증 IOC: 신규 0개(누적 도메인 0·IP 0) / 신규 CVE: 0건(누적 29건, 검증 13/미검증 16)
 
-6개 정기 WebSearch 쿼리와 보강 검색(GTIG/Microsoft 블로그 사이트 검색 포함)을 수행했으나, 2026-11-27 스냅샷 이후 60일 창(2026-09-29~) 내 신규 캠페인은 발견되지 않았습니다. GTIG·Microsoft 공식 블로그 목록을 직접 페치해 확인한 결과, 가장 최근 중국 연계 게시물은 기존에 이미 반영된 GTIG AI Threat Tracker(2026-11-16)·ARMORY CASTLE vSphere(2026-11-19)·Microsoft ARTEX 방어자 가이드(2026-11-25)이며 그 이후 신규 게시물은 없습니다. 검색 스니펫에서 발견한 Autumn Dragon(China-nexus 추정, medium confidence, 동남아 정부·미디어 대상 DLL 사이드로딩)은 최초 공개가 2025-11-18로 60일 창 밖이라 채택하지 않았습니다. CrowdStrike WARP PANDA(2025년 활동 중심, 기술 섹터 대상)도 원문 미확보 상태이며 활동 시점이 60일 창 밖으로 판단되어 미채택. Trellix 2026-11-04 보고서(중국 국가배후 탐지 41.4% 감소, 2026 Q2~Q3 통계)는 특정 그룹·IOC가 없는 트렌드 보고라 캠페인 항목으로 반영하지 않았습니다.
+6개 정기 WebSearch 쿼리를 수행했으나 모두 기존에 이미 반영된 캠페인(GRIDTIDE/UNC2814, Mustang Panda/UNC6384, Storm-0940/ARTEX, ARMORY CASTLE 계열, LEAKY CASTLE/CAIRN 등)의 재보도이거나, 60일 창 밖의 과거 자료(Twill Typhoon 2025-09~2026-04, Salt Typhoon/Bitdefender 아제르바이잔 2025-12~2026-02, QTFY AA 2026-08-26 등)였습니다. 검색에서 새로 식별된 Volt Typhoon "9월 이후 재부상"(SecurityScorecard)·Salt Typhoon/TernDoor(Cisco Talos)·LapDogs SOHO 백도어 확장(Cisco Talos)은 모두 스니펫 수준에서만 확인되고 1차 출처가 네트워크 정책상 미도달(ic3.gov, darktrace.com, bleepingcomputer.com 전부 ENOTFOUND)이거나 원문을 특정하지 못해 이번 실행에서는 채택하지 않았습니다(다음 실행에서 1차 출처 재탐색 예정).
 
-60일 창이 2026-09-29~로 이동하면서, 전일 스냅샷에서 경계에 있던 NeedyMantis(원문 공개 2026-09-28)가 창 밖으로 벗어나 금일부터 "최근 캠페인" 목록에서 제외되었습니다(해시 등 기존 IOC 데이터는 과거 스냅샷에 보존되며 삭제되지 않음). 나머지 11건 캠페인은 창 내 유지됩니다. 7일 창(2026-11-21~2026-11-28) 기준 Storm-0940/ARTEX 방어자 가이드(11-25)만 🔥 유지되며, ARMORY CASTLE/vCenter(11-19)는 9일 경과로 🔥 제외 상태가 유지됩니다.
+GTIG 블로그 목록을 재페치해 확인한 결과, 2026-11-16(AI Threat Tracker) 이후 신규 게시물로 보이는 COLD RELIC·The Rise of LLMJacking·Shutting the Door on the XCPE Botnet·Investigating Ephemeral Supply Chain Tampering·Vulnerability Discovery and Exploitation Trends in the AI Era·Citrix NetScaler 방어 가이드·ShinyHunters/PeopleSoft가 색인에 노출되어 있었으나, 전부 과거 실행(2026-11-10, 11-13, 11-21)에서 이미 원문 확인·China 귀속 근거 없음으로 제외 처리된 게시물입니다(COLD RELIC=러시아 FSB/COLDRIVER, XCPE Botnet=China 소재 OEM의 금전적 동기 활동으로 국가배후 기준 미충족, LLMJacking=금전적 동기, 나머지는 비중국). Microsoft 블로그 목록도 재페치했으며 2026-11-25(ARTEX 방어자 가이드) 이후 신규 게시물이 없음을 확인했습니다.
+
+GridTide·Deception in Depth(UNC6384)·AI Threat Tracker·국방산업기반 위협 보고서·BRICKSTORM 5건을 원문 재확인한 결과 모두 기존에 반영된 IOC·귀속·그룹 정보와 전량 일치했으며, 신규 사실은 발견되지 않았습니다.
 
 ## 최근 캠페인 (최근 60일)
 
@@ -33,7 +35,7 @@
 - 초기 침투: 불명 — LLM을 정찰, 공격표면 스캐닝, 타겟 리서치, 익스플로잇 무기화에 활용한 것으로만 서술
 - 주요 도구/멀웨어: CAIRN(공격용 LLM 프레임워크), LEAKY CASTLE(PRC 계약업체 명칭), PentAGI(공격용 LLM 프레임워크)
 - 관측 시점: 2026년 3분기(Q3 2026) 활동, PentAGI 활동은 2026-08말~10월초, 2026-11-16 GTIG 공개
-- 출처: [GTIG AI Threat Tracker](https://cloud.google.com/blog/topics/threat-intelligence/agentic-threat-activity-crosses-a-significant-threshold) — 2026-11-16 — fetched(이전 실행)
+- 출처: [GTIG AI Threat Tracker](https://cloud.google.com/blog/topics/threat-intelligence/agentic-threat-activity-crosses-a-significant-threshold) — 2026-11-16 — fetched(금일 재확인)
 
 ### CopperDragon(추정 공급자) / SilentDelivery·OceanGate·DarkWire — Sparrow 생태계 기반 3개 클러스터 공급망 추정 ⚠️ (미검증)
 - 귀속: 귀속 미확인 — 검색 결과 종합: "China-nexus intrusion clusters"(Check Point Research 재보도, 원문 research.checkpoint.com 미확보). "CopperDragon"은 Check Point 추정 공급자 명칭이며 3개 클러스터와의 관계는 "unconfirmed"로 서술됨. PLA/MSS 언급 없음.
@@ -91,7 +93,7 @@
 - 관측 시점: 2026-02·2026-07-08~현재, 공개 2026-10-02경
 - 출처: 검색 결과만 확인 — Proofpoint(차단), 재보도(전량 차단)
 
-### UAT-11587 (Antino 백도어) — 아시아 8개국 정부·정책·시민사회 기관 대상 재부상 캠페인 ⚠️ (미검증)
+### UAT-11587 (Antino 백도어) — 아시아 8개국 정부·정책·시민사회 기관 대상 재부상 캠페인 ⚠️ (미검증) — 60일 창 경계, 다음 실행 제외 예정
 - 귀속: 귀속 미확인 — "Talos assesses the actor as China-nexus with high confidence"(재보도 종합, 원문 미검증)
 - 대상: 대만·인도·필리핀·캄보디아·파키스탄·태국·미얀마·시리아 등 — 약 350개 엔드포인트
 - 초기 침투: 대만 학계·시민단체 대상 Gmail 위장 스피어피싱
@@ -121,12 +123,12 @@
 - 신규 캠페인: 없음
 - 신규 IOC: 없음
 - 신규 CVE: 없음
-- 제거: NeedyMantis(Storm-3069) — IOC/해시 삭제 아님, 60일 창(2026-09-29~) 밖으로 벗어나 금일부터 "최근 캠페인" 목록에서만 제외(원문 공개 2026-09-28, 전일 스냅샷에서 "경계 위치, 다음 실행 제외 예정"으로 예고됨). 과거 기록은 [`snapshots/2026-11-27.md`](2026-11-27.md) 등에 보존.
+- 제거: 없음
 - 승격(미검증→검증): 없음
 - 귀속 변경: 없음
 - 신규 그룹: 없음
-- 7일 창(🔥) 변동: Storm-0940/ARTEX(11-25)만 🔥 유지. ARMORY CASTLE/vCenter(11-19)는 9일 경과로 🔥 제외 유지.
-- 비고: WebSearch 8건, WebFetch 4건 수행(성공 2 — GTIG·Microsoft 공식 블로그 목록 페이지를 직접 확인해 2026-11-25 이후 중국 연계 신규 게시물 없음을 검증 / 실패 2 — www.imda.gov.sg(Autumn Dragon 원문), www.techrepublic.com(WARP PANDA 재보도) 모두 ENOTFOUND). 검토했으나 채택하지 않은 항목: Autumn Dragon(China-nexus 추정 medium confidence, 최초 공개 2025-11-18로 60일 창 밖), CrowdStrike WARP PANDA(활동 시점 2025년 중심, 원문 미확보), Trellix 2026-11-04 CyberThreat 통계 보고(특정 그룹·IOC 미기재).
+- 7일 창(🔥) 변동: Storm-0940/ARTEX(11-25)만 🔥 유지(4일 경과). ARMORY CASTLE/vCenter(11-19)는 10일 경과로 🔥 제외 유지.
+- 비고: 60일 창이 2026-09-30~로 이동. UAT-11587(Antino, 원문 공개 2026-09-30)이 창의 마지막 경계일에 위치해 금일까지는 유지되나, 다음 실행(2026-11-30, 창 2026-10-01~)부터는 제외될 예정. 나머지 10건 캠페인은 창 내 유지. WebSearch 6건, WebFetch 10건 수행(성공 7 — GRIDTIDE·Deception in Depth(UNC6384)·AI Threat Tracker·국방산업기반 보고서·BRICKSTORM 5건 원문 재확인(전부 기존 반영 내용과 일치, 신규 없음) + GTIG·Microsoft 블로그 목록 재페치(신규 China 연계 게시물 없음 확인) / 실패 3 — www.ic3.gov, www.darktrace.com, www.bleepingcomputer.com 전부 ENOTFOUND). 검토했으나 채택하지 않은 항목: Volt Typhoon "9월 이후 재부상"(SecurityScorecard, 스니펫 수준, 1차 출처 미도달), Salt Typhoon/TernDoor(Cisco Talos, 스니펫 수준), LapDogs SOHO 백도어 확장(Cisco Talos, 스니펫 수준) — 모두 1차 출처 미확보로 보류, 다음 실행에서 재탐색 예정.
 
 ## 차단 운영 포맷 (복붙용)
 
@@ -216,13 +218,13 @@ www.twisinbeth.com
 ```
 
 ## 출처
+- [GTIG — Disrupting the GRIDTIDE Global Cyber Espionage Campaign](https://cloud.google.com/blog/topics/threat-intelligence/disrupting-gridtide-global-espionage-campaign) — Google GTIG — 2026-02-25 — fetched(금일 재확인)
+- [GTIG — Deception in Depth (UNC6384/Mustang Panda)](https://cloud.google.com/blog/topics/threat-intelligence/prc-nexus-espionage-targets-diplomats) — Google GTIG — 2025-08-25 — fetched(금일 재확인)
+- [GTIG AI Threat Tracker: Agentic Threat Activity Crosses a Significant Threshold](https://cloud.google.com/blog/topics/threat-intelligence/agentic-threat-activity-crosses-a-significant-threshold) — Google GTIG — 2026-11-16 — fetched(금일 재확인)
+- [GTIG — Beyond the Battlefield: Threats to the Defense Industrial Base](https://cloud.google.com/blog/topics/threat-intelligence/threats-to-defense-industrial-base) — Google GTIG — 2026-02-10 — fetched(금일 재확인)
+- [GTIG — BRICKSTORM Espionage Campaign](https://cloud.google.com/blog/topics/threat-intelligence/brickstorm-espionage-campaign) — Google GTIG/Mandiant — 2025-09-24 — fetched(금일 재확인)
 - [GTIG 블로그 목록](https://cloud.google.com/blog/topics/threat-intelligence) — Google GTIG/Mandiant — 상시 갱신 — fetched(금일, 목록 확인용)
 - [Microsoft Security Blog 목록](https://www.microsoft.com/en-us/security/blog/) — Microsoft — 상시 갱신 — fetched(금일, 목록 확인용)
-- [Microsoft — What defenders need to know about ARTEX, the agentic AI framework threat actors abuse](https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/) — Microsoft — 2026-11-25 — fetched(이전 실행)
-- [GTIG AI Threat Tracker: Agentic Threat Activity Crosses a Significant Threshold](https://cloud.google.com/blog/topics/threat-intelligence/agentic-threat-activity-crosses-a-significant-threshold) — Google GTIG — 2026-11-16 — fetched(이전 실행)
-- [ARMORY CASTLE Exploits vSphere](https://cloud.google.com/blog/topics/threat-intelligence/armory-castle-exploits-vsphere) — Google GTIG — 2026-11-19 — fetched(이전 실행)
-- [ARTEX and Friends: Enter Agentic Offensive Frameworks](https://cloud.google.com/blog/topics/threat-intelligence/artex-and-friends-enter-agentic-offensive-frameworks) — Google GTIG/Mandiant — 2026-10-30 — fetched(이전 실행)
-- [AI-driven, large-scale nation-state campaign using ARTEX enables supply chain compromise](https://www.microsoft.com/en-us/security/blog/2026/10/21/storm-0940-uses-artex-agentic-ai-connectwise-supply-chain-compromise/) — Microsoft — 2026-10-21 — fetched(이전 실행)
-- [ARMORY CASTLE Exploits BeyondTrust](https://cloud.google.com/blog/topics/threat-intelligence/armory-castle-exploits-beyondtrust) — Google GTIG — 2026-10-15 — fetched(이전 실행)
-- IMDA Singapore — Autumn Dragon 원문 PDF — IMDA — 날짜 불명 — blocked(ENOTFOUND, 금일 신규 시도, 60일 창 밖 판단으로 미채택)
-- TechRepublic — WARP PANDA(CrowdStrike 재보도) — TechRepublic — 날짜 불명 — blocked(ENOTFOUND, 금일 신규 시도)
+- www.ic3.gov — FBI/CNMF QTFY 권고 — 날짜 불명 — blocked(ENOTFOUND, 금일 신규 시도)
+- www.darktrace.com — Twill Typhoon 태국 왕실경찰 캠페인 — Darktrace — 날짜 불명 — blocked(ENOTFOUND, 금일 신규 시도)
+- www.bleepingcomputer.com — Volt Typhoon 봇넷 재구축 보도 — 날짜 불명 — blocked(ENOTFOUND, 금일 신규 시도)
