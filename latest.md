@@ -1,17 +1,17 @@
-# China State APT Campaign Snapshot — 2026-11-30 UTC
+# China State APT Campaign Snapshot — 2026-12-01 UTC
 
 ## 수집 상태
-- 페치 성공: [GTIG 블로그 목록 페이지](https://cloud.google.com/blog/topics/threat-intelligence)(신규 게시물 확인용, 금일); [Microsoft Security Blog 목록 페이지](https://www.microsoft.com/en-us/security/blog/)(신규 게시물 확인용, 금일 — 신규 게시물 1건 발견: 2026-11-29); [Microsoft — Defending Against ARTEX with Microsoft Perception](https://www.microsoft.com/en-us/security/blog/2026/11/29/defending-against-artex-with-microsoft-perception/)(신규, 2026-11-29, 금일 신규 확인)
-- 페치 차단(ENOTFOUND): www.nextgov.com(Volt Typhoon "Silent Train" 재구축 보도, 신규 시도), www.helpnetsecurity.com(Cisco Talos UAT-11473/Silent Train 연계 보도, 신규 시도), www.scworld.com(Salt Typhoon 주방위군 네트워크 침해 보도, 신규 시도), cyberscoop.com(FBI Salt Typhoon 지속 위협 보도, 신규 시도), securelist.com(CVE-2026-59310 vCenter 익스플로잇, 신규 시도), www.infosecurity-magazine.com(CopperDragon/Sparrow 생태계 보도, 신규 시도)
+- 페치 성공: [GTIG 블로그 목록 페이지](https://cloud.google.com/blog/topics/threat-intelligence)(신규 게시물 확인용, 금일); [Microsoft Security Blog 목록 페이지](https://www.microsoft.com/en-us/security/blog/)(신규 게시물 확인용, 금일)
+- 페치 차단(ENOTFOUND): unit42.paloaltonetworks.com(Volt Typhoon 태그 페이지, 신규 시도), blog.talosintelligence.com(UAT-11473/KeyDrift 재확인용, 신규 시도)
 - 검증된 IOC: 신규 0개(누적 도메인 35·IP 42, 변동 없음) / 미검증 IOC: 신규 0개(누적 도메인 0·IP 0) / 신규 CVE: 0건(누적 29건, 검증 13/미검증 16)
 
-6개 정기 WebSearch 쿼리를 수행했으나 모두 기존에 이미 반영된 캠페인(Storm-0940/ARTEX, ARMORY CASTLE 계열, LEAKY CASTLE/CAIRN, GRIDTIDE/UNC2814, UNC6508, Twill Typhoon 등)의 재보도이거나, 60일 창 밖의 과거 자료(Salt Typhoon/Bitdefender 아제르바이잔 2025-12~2026-02, CISA AA25-239A 2025-08-27 등)였습니다.
+6개 정기 WebSearch 쿼리를 수행했으나 전부 기존에 이미 반영된 캠페인(Storm-0940/ARTEX, ARMORY CASTLE 계열, UAT-11473/KeyDrift·Volt Typhoon "Silent Train" 인프라 중첩, CISA AA26-281A/Integrity Technology Group, UNC2814/GRIDTIDE, UNC6508 등)의 재보도이거나, 60일 창 밖의 과거 자료(Salt Typhoon/Bitdefender 아제르바이잔 2025-12~2026-02, Mustang Panda 인도 캠페인 2026-06, CISA AA25-239A 2025-08-27 등)였습니다.
 
-검색에서 새로 식별된 Volt Typhoon "Silent Train" 재구축(Nextgov, 2026-10 보도) 및 UAT-11473과의 인프라 중첩(Cisco Talos/Help Net Security 재보도)은 기존에 반영된 UAT-11473/KeyDrift(CVE-2026-20127, Volt Typhoon 인프라 중첩 서술 포함) 캠페인과 동일 사안으로 판단되며, 1차 출처(nextgov.com, helpnetsecurity.com)가 전부 ENOTFOUND로 신규 세부사항을 추가하지 못했습니다. Salt Typhoon 주방위군 침해(scworld.com) 및 FBI 지속 위협 발언(cyberscoop.com)도 1차 출처 미도달로 미채택. CVE-2026-59310 vCenter 캠페인(securelist.com) 역시 미도달로 기존 미검증 상태 유지. CopperDragon/Sparrow 생태계 보도(infosecurity-magazine.com) 역시 미도달로 기존 미검증 상태 유지.
+GTIG 블로그 목록을 재페치해 신규 게시물 2건(COLD RELIC, Shutting the Door on the XCPE Botnet)을 추가로 검토했습니다. 두 건 모두 보강 WebSearch로 확인한 결과 China 국가배후 기준을 충족하지 않아 제외합니다: COLD RELIC은 러시아 FSB 연계(Star Blizzard/Callisto/Gossamer Bear)로 서술되며, XCPE 봇넷은 GTIG가 "high confidence"로 중국 소재 제조사(Videostrong Technology)의 금전적 동기 활동으로 평가해 국가배후가 아닙니다. "Investigating Ephemeral Supply Chain Tampering" 및 Citrix NetScaler(CVE-2026-88772) 방어 가이드 게시물은 China-nexus 연관 가능성이 보강 검색에서 뚜렷하게 확인되지 않았고(전자는 특정 행위자 미특정, 후자는 공개일 2026-09-29/30로 60일 창 밖) 원문을 직접 페치하지 못해 채택하지 않았습니다. Microsoft 블로그 목록도 재페치했으며 2026-11-29(ARTEX/Perception) 이후 신규 게시물이 없음을 확인했습니다.
 
-Microsoft 블로그 목록을 재페치해 2026-11-25(ARTEX 방어자 가이드) 이후 신규 게시물 1건([Defending Against ARTEX with Microsoft Perception], 2026-11-29)을 확인하고 원문을 페치했습니다. 해당 게시물은 ARTEX가 금전적 동기의 Storm-3358(캄보디아 소재 클러스터, 국가귀속 없음)과 금융권 대상 캠페인으로 확장되었다고 서술하나, Storm-3358은 "financially motivated"로만 서술되어 중국 국가배후 기준을 충족하지 않으므로 본 리포트에 포함하지 않습니다. Storm-0940 관련 신규 세부사항(10월 보고서·Wiz 기사 링크)은 CVE·IOC가 게시물 본문에 직접 기재되지 않아 승격 보류. GTIG 블로그 목록도 재페치했으며 2026-11-16(AI Threat Tracker) 이후 신규 게시물이 없음을 확인했습니다.
+새로 식별된 "PLA Unit 61046·Cyberspace Force 8th Bureau 연계 Guangdong Chanming 익명화 네트워크" 보도(CyberSecurityNews 재인용, 2026-08-18 공개)는 PLA 직접 언급을 포함하나 (1) 60일 창 밖이고 (2) 1차 출처 미확보로 금일 "최근 캠페인"에 등재하지 않았습니다. 다음 실행에서 1차 출처 재탐색 대상으로 보류합니다.
 
-## 최근 캠페인 (최근 60일, 2026-10-01~)
+## 최근 캠페인 (최근 60일, 2026-10-02~)
 
 ### Storm-0940(UNC7228) — ARTEX AI 에이전트 기반 ConnectWise 공급망 침해, M365 테넌트 대량 표적화 + ARTEX 금융권 확산 동향 🔥
 - 귀속: 귀속 미확인 — 원문 인용: "China-state aligned actor"(Microsoft, 검증) / "PRC-nexus actor STORM-0940"(GTIG 인용, 검증). Microsoft 2026-11-25/11-29 게시물은 행위자 전반을 "state-sponsored and financially motivated threat actors"로만 일반화 서술. PLA/MSS 명시 없음.
@@ -19,7 +19,7 @@ Microsoft 블로그 목록을 재페치해 2026-11-25(ARTEX 방어자 가이드)
 - 초기 침투: ConnectWise Cloud Backup 멀티테넌트 앱 공급망 침해 → 신뢰된 OAuth 앱 경유. 2026-10-10~14 패스워드 스프레이(단일 캠페인에서 실패 로그인 151,000건 이상, 분당 최대 2,900건). CVE 명시 없음
 - 주요 도구/멀웨어: ARTEX(오픈소스 멀티에이전트 LLM 펜테스트 프레임워크, Go+Next.js), 웹셸 `cl1217.jsp` 등. Microsoft는 Storm-0940 외에도 Storm-3358(금전적 동기, 국가귀속 없음), Onyx Sleet, Pearl Sleet, Crystal Typhoon, Salt Typhoon도 ARTEX를 도구체계에 통합했다고 서술(구체 캠페인·CVE·IOC는 2026-11-29 게시물에도 미기재)
 - 관측 시점: 최소 2026-08말부터, 2026-10-21 Microsoft 공개, 2026-10-30 GTIG/Mandiant 보강, 2026-11-25/11-29 Microsoft 방어자 가이드 추가 보강
-- 출처: [Microsoft](https://www.microsoft.com/en-us/security/blog/2026/10/21/storm-0940-uses-artex-agentic-ai-connectwise-supply-chain-compromise/) — 2026-10-21 — fetched(이전 실행); [GTIG/Mandiant](https://cloud.google.com/topics/threat-intelligence/artex-and-friends-enter-agentic-offensive-frameworks) — 2026-10-30 — fetched(이전 실행); [Microsoft — ARTEX 방어자 가이드](https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/) — 2026-11-25 — fetched(이전 실행); [Microsoft — Defending Against ARTEX with Microsoft Perception](https://www.microsoft.com/en-us/security/blog/2026/11/29/defending-against-artex-with-microsoft-perception/) — 2026-11-29 — fetched(금일 신규)
+- 출처: [Microsoft](https://www.microsoft.com/en-us/security/blog/2026/10/21/storm-0940-uses-artex-agentic-ai-connectwise-supply-chain-compromise/) — 2026-10-21 — fetched(이전 실행); [GTIG/Mandiant](https://cloud.google.com/topics/threat-intelligence/artex-and-friends-enter-agentic-offensive-frameworks) — 2026-10-30 — fetched(이전 실행); [Microsoft — ARTEX 방어자 가이드](https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/) — 2026-11-25 — fetched(이전 실행); [Microsoft — Defending Against ARTEX with Microsoft Perception](https://www.microsoft.com/en-us/security/blog/2026/11/29/defending-against-artex-with-microsoft-perception/) — 2026-11-29 — fetched(이전 실행)
 
 ### ARMORY CASTLE(구 UNC5221) — VMware vCenter 제로데이(CVE-2026-123890) 추가 익스플로잇, SLIMSAVAGE·BONESAW·LAZYBONES 등 신규 툴셋
 - 귀속: 귀속 미확인 — 원문 인용: "ARMORY CASTLE, a suspected PRC-nexus espionage threat actor (formerly tracked as UNC5221)" (GTIG, 검증). PLA/MSS 명시 없음.
@@ -38,7 +38,7 @@ Microsoft 블로그 목록을 재페치해 2026-11-25(ARTEX 방어자 가이드)
 - 출처: [GTIG AI Threat Tracker](https://cloud.google.com/blog/topics/threat-intelligence/agentic-threat-activity-crosses-a-significant-threshold) — 2026-11-16 — fetched(이전 실행)
 
 ### CopperDragon(추정 공급자) / SilentDelivery·OceanGate·DarkWire — Sparrow 생태계 기반 3개 클러스터 공급망 추정 ⚠️ (미검증)
-- 귀속: 귀속 미확인 — 검색 결과 종합: "China-nexus intrusion clusters"(Check Point Research 재보도, 원문 research.checkpoint.com 미확보; infosecurity-magazine.com 금일 재시도도 ENOTFOUND). "CopperDragon"은 Check Point 추정 공급자 명칭이며 3개 클러스터와의 관계는 "unconfirmed"로 서술됨. PLA/MSS 언급 없음.
+- 귀속: 귀속 미확인 — 검색 결과 종합: "China-nexus intrusion clusters"(Check Point Research 재보도, 원문 research.checkpoint.com 미확보). "CopperDragon"은 Check Point 추정 공급자 명칭이며 3개 클러스터와의 관계는 "unconfirmed"로 서술됨. PLA/MSS 언급 없음.
 - 대상: 통신사, 정부기관, 군, 연구기관, critical infrastructure 등 21개국
 - 초기 침투: 불명 — 재보도에 구체 벡터·CVE 미기재
 - 주요 도구/멀웨어: SquadC, AnnobinDoor, SparrowShell — Sparrow 프레임워크 기반 코드 유사성으로 FamousSparrow와의 연관성 시사되나 원문 미확보
@@ -58,7 +58,7 @@ Microsoft 블로그 목록을 재페치해 2026-11-25(ARTEX 방어자 가이드)
 - 대상: 우주·위성 서비스, 국방·항공우주 기술, 정책 연구기관
 - 초기 침투: CVE-2026-20127(Cisco Catalyst SD-WAN Controller, vSmart/vBond 인증 우회, CVSS 10.0)
 - 주요 도구/멀웨어: KeyDrift 프레임워크 — PolyFlame(`libdssl.so`), LittleFilch(OpenSSL `SSL_read` 후킹)
-- 관측 시점: 활동 "historical", 공개 2026-10-28(Cisco Talos). Volt Typhoon의 "Silent Train" 재구축 보도(Nextgov, 2026-10)와 동일 인프라로 추정되나 1차 출처 전부 미도달(nextgov.com, helpnetsecurity.com 금일 ENOTFOUND)로 세부사항 추가 못함
+- 관측 시점: 활동 "historical", 공개 2026-10-28(Cisco Talos). Volt Typhoon의 "Silent Train" 재구축 보도(Nextgov, 2026-10)와 동일 인프라로 추정되나 1차 출처 전부 미도달(nextgov.com, blog.talosintelligence.com 금일 재시도 ENOTFOUND)로 세부사항 추가 못함
 - 출처: 검색 결과만 확인 — Cisco Talos(차단), Lumen(차단), 재보도(일부 차단)
 
 ### ARMORY CASTLE(구 UNC5221) — BeyondTrust Remote Support 제로데이 익스플로잇, SAWFLY·BARECLAW
@@ -112,16 +112,16 @@ Microsoft 블로그 목록을 재페치해 2026-11-25(ARTEX 방어자 가이드)
 신규 없음. 기존 항목은 [`snapshots/2026-09-07.md`](2026-09-07.md), [`snapshots/2026-10-16.md`](2026-10-16.md), [`snapshots/2026-11-03.md`](2026-11-03.md), [`snapshots/2026-11-21.md`](2026-11-21.md) 참조.
 
 ## 이번 실행 변경사항
-- 신규 캠페인: 없음(신규 게시물 1건 확인 — Microsoft ARTEX/Perception, 2026-11-29 — 하지만 신규 국가배후 귀속·CVE·IOC 없어 별도 캠페인으로 등재하지 않음, Storm-0940 출처 목록에 추가)
+- 신규 캠페인: 없음
 - 신규 IOC: 없음
 - 신규 CVE: 없음
 - 제거: 없음
 - 승격(미검증→검증): 없음
 - 귀속 변경: 없음
 - 신규 그룹: 없음
-- 60일 창 제외: UAT-11587(Antino 백도어, 원문 공개 2026-09-30)이 60일 창(2026-10-01~) 밖으로 이탈해 금일부터 "최근 캠페인" 목록에서 제외. 해당 캠페인 세부사항은 [`snapshots/2026-11-29.md`](2026-11-29.md) 등 과거 스냅샷에 보존됨. 캠페인 관련 IOC는 전부 미검증이었으며 블록리스트에 포함된 바 없어 블록리스트 변동 없음.
-- 7일 창(🔥) 변동: Storm-0940/ARTEX(최신 게시물 11-29)만 🔥 유지. ARMORY CASTLE/vCenter(11-19)는 11일 경과로 🔥 제외 유지.
-- 비고: WebSearch 6건, WebFetch 9건 수행(성공 3 — GTIG·Microsoft 블로그 목록 재페치(GTIG 신규 없음, Microsoft 신규 1건 확인) + 해당 신규 게시물 원문 확인 / 실패 6 — www.nextgov.com, www.helpnetsecurity.com, www.scworld.com, cyberscoop.com, securelist.com, www.infosecurity-magazine.com 전부 ENOTFOUND). 검토했으나 채택하지 않은 항목: Volt Typhoon "Silent Train" 재구축(Nextgov, 1차 출처 미도달), Salt Typhoon 주방위군 네트워크 침해(SCWorld, 미도달), FBI Salt Typhoon 지속 위협 발언(CyberScoop, 미도달), CVE-2026-59310 vCenter 상세(Securelist, 미도달), Storm-3358 ARTEX 금융권 확산(Microsoft 2026-11-29, 국가귀속 없이 "financially motivated"로만 서술되어 기준 미충족) — 전부 다음 실행에서 1차 출처 재탐색 예정.
+- 60일 창 변동: 없음(창이 2026-10-01~에서 2026-10-02~로 1일 이동했으나 현재 등재된 모든 캠페인의 공개일/관측일이 2026-10-02 이후라 제외 대상 없음)
+- 7일 창(🔥) 변동: Storm-0940/ARTEX(최신 게시물 11-29)만 🔥 유지. 그 외 모두 7일 경과로 🔥 제외 유지.
+- 비고: WebSearch 8건(정기 6건 + GTIG 신규 게시물 2건 보강 검증), WebFetch 4건 수행(성공 2 — GTIG·Microsoft 블로그 목록 재페치 / 실패 2 — unit42.paloaltonetworks.com, blog.talosintelligence.com 전부 ENOTFOUND). GTIG 블로그에서 확인된 신규 게시물 2건(COLD RELIC, XCPE 봇넷)은 보강 WebSearch로 중국 국가배후 기준 미충족을 확인해 채택하지 않음. 검토했으나 채택하지 않은 항목: PLA Unit 61046/Cyberspace Force 8th Bureau 연계 Guangdong Chanming 익명화 네트워크 보도(60일 창 밖 + 1차 출처 미확보, 다음 실행 재탐색 대상), Mustang Panda 인도 캠페인(2026-06, 60일 창 밖), Salt Typhoon 아제르바이잔(2025-12~2026-02, 60일 창 밖), CVE-2026-88772 NetScaler 방어 가이드(공개 2026-09-29/30, 60일 창 밖).
 
 ## 차단 운영 포맷 (복붙용)
 
@@ -213,10 +213,5 @@ www.twisinbeth.com
 ## 출처
 - [GTIG 블로그 목록](https://cloud.google.com/blog/topics/threat-intelligence) — Google GTIG/Mandiant — 상시 갱신 — fetched(금일, 목록 확인용)
 - [Microsoft Security Blog 목록](https://www.microsoft.com/en-us/security/blog/) — Microsoft — 상시 갱신 — fetched(금일, 목록 확인용)
-- [Microsoft — Defending Against ARTEX with Microsoft Perception](https://www.microsoft.com/en-us/security/blog/2026/11/29/defending-against-artex-with-microsoft-perception/) — Microsoft — 2026-11-29 — fetched(금일 신규)
-- www.nextgov.com — Volt Typhoon "Silent Train" 재구축 — Nextgov — 2026-10 — blocked(ENOTFOUND, 금일 신규 시도)
-- www.helpnetsecurity.com — Cisco Talos UAT-11473/Volt Typhoon 인프라 중첩 — Help Net Security — 날짜 불명 — blocked(ENOTFOUND, 금일 신규 시도)
-- www.scworld.com — Salt Typhoon 주방위군 네트워크 침해 — SC World — 날짜 불명 — blocked(ENOTFOUND, 금일 신규 시도)
-- cyberscoop.com — FBI Salt Typhoon 지속 위협 발언 — CyberScoop — 2026 — blocked(ENOTFOUND, 금일 신규 시도)
-- securelist.com — CVE-2026-59310 vCenter 익스플로잇 — Kaspersky Securelist — 날짜 불명 — blocked(ENOTFOUND, 금일 신규 시도)
-- www.infosecurity-magazine.com — CopperDragon/Sparrow 생태계 — Infosecurity Magazine — 2026-11 — blocked(ENOTFOUND, 금일 신규 시도)
+- unit42.paloaltonetworks.com — Volt Typhoon 태그 페이지 — Unit 42 — 상시 갱신 — blocked(ENOTFOUND, 금일 신규 시도)
+- blog.talosintelligence.com — UAT-11473/KeyDrift 재확인용 — Cisco Talos — 상시 갱신 — blocked(ENOTFOUND, 금일 신규 시도)
