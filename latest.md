@@ -1,20 +1,20 @@
-# China State APT Campaign Snapshot — 2026-12-04 UTC
+# China State APT Campaign Snapshot — 2026-12-05 UTC
 
 ## 수집 상태
-- 페치 성공: [GTIG 블로그 목록 페이지](https://cloud.google.com/blog/topics/threat-intelligence)(신규 게시물 확인용, 금일); [Microsoft Security Blog 목록 페이지](https://www.microsoft.com/en-us/security/blog/)(신규 게시물 확인용, 금일); [Microsoft — Unpacking the SoftwareOK attack chain](https://www.microsoft.com/en-us/security/blog/2026/12/02/unpacking-the-softwareok-attack-chain-a-python-rat-and-native-backdoor/)(신규 게시물 검토, 금일)
-- 페치 차단(ENOTFOUND): www.bitdefender.com(Salt Typhoon 아제르바이잔 캠페인 1차 출처 보강 시도, 신규 시도), www.crowdstrike.com(VAPOR PANDA 1차 출처 보강 시도, 신규 시도)
+- 페치 성공: [GTIG 블로그 목록 페이지](https://cloud.google.com/blog/topics/threat-intelligence)(신규 게시물 확인용, 금일); [Microsoft Security Blog 목록 페이지](https://www.microsoft.com/en-us/security/blog/)(신규 게시물 확인용, 금일); [Microsoft — Threat actors use AI-assisted framework to target Linux systems (CyberStrikeAI)](https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike/)(신규 게시물 검토, 금일)
+- 페치 차단(ENOTFOUND): unit42.paloaltonetworks.com(China 태그 목록 보강 시도, 신규 시도), research.checkpoint.com(CopperDragon/Sparrow 계열 1차 출처 보강 시도, 신규 시도)
 - 검증된 IOC: 신규 0개(누적 도메인 35·IP 42, 변동 없음) / 미검증 IOC: 신규 0개(누적 도메인 0·IP 0) / 신규 CVE: 0건(누적 29건, 검증 13/미검증 16)
 
-6개 정기 WebSearch 쿼리(IOC, Typhoon 계열, APT31/40/41, Mustang Panda/i-Soon/Chengdu 404, CISA PRC 권고, PLA SSF)를 수행했으나 전부 기존에 이미 반영된 캠페인(Storm-0940/ARTEX, ARMORY CASTLE 계열, Salt Typhoon 아제르바이잔, Volt Typhoon "Silent Train"/봇넷 재부상, AA26-281A 등)의 재보도이거나 60일 창 밖의 과거 자료(Unit 42 CL-STA-1087, 공개 2026-03, 활동 2020년부터; Mustang Panda PlugX Diplomacy, 2025-12~2026-01 등)였습니다.
+6개 정기 WebSearch 쿼리(IOC, Typhoon 계열, APT31/40/41, Mustang Panda/i-Soon/Chengdu 404, CISA PRC 권고, PLA SSF/Cyberspace Force)를 수행했으나 전부 기존에 이미 반영된 캠페인(Storm-0940/ARTEX, ARMORY CASTLE 계열, Salt Typhoon 아제르바이잔, Volt Typhoon "Silent Train"/봇넷 재부상, AA26-281A 등)의 재보도이거나 60일 창 밖의 과거 자료(Mustang Panda PlugX Diplomacy 2025-12~2026-01, EggStreme/CoolClient 등)였습니다. PLA 귀속과 관련해 "PLA Unit 61046 및 Cyberspace Force 8th Bureau"를 언급하는 검색 스니펫을 발견했으나 1차 출처를 확보하지 못해 미채택.
 
-GTIG·Microsoft 블로그 목록을 재페치해 전일(2026-12-03) 이후 신규 게시물을 확인했습니다. GTIG는 전일과 동일한 최신 11건으로 신규 게시물 없음. Microsoft는 2026-12-02 "Unpacking the SoftwareOK Attack Chain: A Python RAT and Native Backdoor"가 신규 게시물로 확인되어 본문을 재페치·검토했으나, 원문이 "Microsoft has not attributed this activity to a named threat actor"로 명시하며 국가·행위자 귀속이 전혀 없어(중국 귀속 포함 전무) 본 리포트의 수록 기준("출처가 중국 국가 배후 행위자로 명시적으로 귀속한 캠페인만 포함")을 충족하지 못해 미채택. Microsoft 2026-12-03 "What's new in Microsoft Security: December 2026"은 제품 공지 성격으로 캠페인·귀속 정보 없어 미채택.
+GTIG·Microsoft 블로그 목록을 재페치해 전일(2026-12-04) 이후 신규 게시물을 확인했습니다. GTIG는 전일과 동일한 최신 11건으로 신규 게시물 없음. Microsoft는 전일 대비 "What's new in Microsoft Security: December 2026"(12-03, 제품 공지, 캠페인·귀속 정보 없어 미채택)과 "Threat actors use AI-assisted framework to target Linux systems"(CyberStrikeAI, 12-01)가 신규 확인되어 후자를 재페치·검토했으나, 원문이 ISP 침투를 "CyberStrikeAI" 인스턴스에만 연결하고 그 외 7개 침투는 "not confirmed CyberStrikeAI operations or one campaign"으로 서술하며, 전체 활동에 중국·국가 귀속 표현이 전혀 없어 본 리포트의 수록 기준("출처가 중국 국가 배후 행위자로 명시적으로 귀속한 캠페인만 포함")을 충족하지 못해 미채택.
 
-보강 시도로 www.bitdefender.com(Salt Typhoon 아제르바이잔 캠페인 1차 출처), www.crowdstrike.com(VAPOR PANDA 1차 출처) 신규 접근을 시도했으나 둘 다 ENOTFOUND(세션 네트워크 정책상 미허용)로 차단되어 미확보했습니다.
+보강 시도로 unit42.paloaltonetworks.com(Palo Alto Unit 42 China 태그 목록), research.checkpoint.com(CopperDragon/Sparrow 계열 1차 출처) 신규 접근을 시도했으나 둘 다 ENOTFOUND(세션 네트워크 정책상 미허용)로 차단되어 미확보했습니다.
 
-## 최근 캐페인 (최근 60일, 2026-10-05~)
+## 최근 캐페인 (최근 60일, 2026-10-06~)
 
 ### Storm-0940(UNC7228) — ARTEX AI 에이전트 기반 ConnectWise 공급망 침해, M365 테넌트 대량 표적화 + ARTEX 금융권 확산 동향 🔥
-- 귀속: 귀속 미확인 — 원문 인용: "China-state aligned actor"(Microsoft, 검증) / "PRC-nexus actor STORM-0940"(GTIG 인용, 검증). Microsoft 2026-11-25/11-29 게시물은 행위자 전반을 "state-sponsored and financially motivated threat actors"로만 일반화 서술. PLA/MSS 명시 없음.
+- 귀속: 귀속 미확인 — 원문 인용: "China-state aligned actor"(Microsoft, 검증) / "PRC-nexus actor STORM-0940"(GTIG 인용, 검증). PLA/MSS 명시 없음.
 - 대상: 항공우주·국방, 자동차, 화학, 에너지, 금융서비스, 정부, 법률, 제조, 미디어, 군, 반도체, 소프트웨어, 기술, 싱크탱크·비영리단체 등 전 세계 수백 개 조직. ConnectWise Cloud Backup 멀티테넌트 앱 통해 2,250개 이상 M365 테넌트 대상화.
 - 초기 침투: ConnectWise Cloud Backup 멀티테넌트 앱 공급망 침해 → 신뢰된 OAuth 앱 경유. 2026-10-10~14 패스워드 스프레이(단일 캠페인에서 실패 로그인 151,000건 이상, 분당 최대 2,900건). CVE 명시 없음
 - 주요 도구/멀웨어: ARTEX(오픈소스 멀티에이전트 LLM 펜테스트 프레임워크, Go+Next.js), 웹셸 `cl1217.jsp` 등. Microsoft는 Storm-0940 외에도 Storm-3358(금전적 동기, 국가귀속 없음), Onyx Sleet, Pearl Sleet, Crystal Typhoon, Salt Typhoon도 ARTEX를 도구체계에 통합했다고 서술(구체 캠페인·CVE·IOC는 2026-11-29 게시물에도 미기재)
@@ -38,7 +38,7 @@ GTIG·Microsoft 블로그 목록을 재페치해 전일(2026-12-03) 이후 신�
 - 출처: [GTIG AI Threat Tracker](https://cloud.google.com/blog/topics/threat-intelligence/agentic-threat-activity-crosses-a-significant-threshold) — 2026-11-16 — fetched(이전 실행)
 
 ### CopperDragon(추정 공급자) / SilentDelivery·OceanGate·DarkWire — Sparrow 생태계 기반 3개 클러스터 공급망 추정 ⚠️ (미검증)
-- 귀속: 귀속 미확인 — 검색 결과 종합: "China-nexus intrusion clusters"(Check Point Research 재보도, 원문 research.checkpoint.com 미확보). "CopperDragon"은 Check Point 추정 공급자 명칭이며 3개 클러스터와의 관계는 "unconfirmed"로 서술됨. PLA/MSS 언급 없음.
+- 귀속: 귀속 미확인 — 검색 결과 종합: "China-nexus intrusion clusters"(Check Point Research 재보도, 원문 research.checkpoint.com 금일 재시도도 ENOTFOUND로 미확보). "CopperDragon"은 Check Point 추정 공급자 명칭이며 3개 클러스터와의 관계는 "unconfirmed"로 서술됨. PLA/MSS 언급 없음.
 - 대상: 통신사, 정부기관, 군, 연구기관, critical infrastructure 등 21개국
 - 초기 침투: 불명 — 재보도에 구체 벡터·CVE 미기재
 - 주요 도구/멀웨어: SquadC, AnnobinDoor, SparrowShell — Sparrow 프레임워크 기반 코드 유사성으로 FamousSparrow와의 연관성 시사되나 원문 미확보
@@ -51,7 +51,7 @@ GTIG·Microsoft 블로그 목록을 재페치해 전일(2026-12-03) 이후 신�
 - 초기 침투: 불명 — ARTEX를 DeepSeek 등으로 구동한 자동화된 정찰·침투(재보도)
 - 주요 도구/멀웨어: ARTEX, BLOODALCHEMY 백도어
 - 관측 시점: 캠페인 2026-10-17~10-28, 공개 2026-10-29~30
-- 출처: 검색 결과만 확인 — CrowdStrike(금일 재시도, ENOTFOUND로 미확보), 재보도(다수)
+- 출처: 검색 결과만 확인 — CrowdStrike(차단), 재보도(다수)
 
 ### UAT-11473(KeyDrift) — Cisco SD-WAN 제로데이, Volt Typhoon "Silent Train" 인프라 중첩 ⚠️ (미검증)
 - 귀속: 귀속 미확인 — Talos 원문(재보도 종합)은 UAT-11473 자체에 국가 귀속 표현을 직접 사용하지 않음. "infrastructure overlaps considerably with Volt Typhoon's 'Silent Train'"로만 서술. PLA/MSS 언급 없음.
@@ -99,13 +99,13 @@ GTIG·Microsoft 블로그 목록을 재페치해 전일(2026-12-03) 이후 신�
 - 신규 캠페인: 없음
 - 신규 IOC: 없음
 - 신규 CVE: 없음
-- 제거: 없음(모든 기존 IOC·CVE·그룹은 cumulative 파일에 보존. 아래 "60일 창 변동"은 삭제가 아니라 표시 구간 이동임)
+- 제거: 없음(모든 기존 IOC·CVE·그룹은 cumulative 파일에 보존)
 - 승격(미검증→검증): 없음
 - 귀속 변경: 없음
 - 신규 그룹: 없음
-- 60일 창 변동: 창이 2026-10-04~에서 2026-10-05~로 1일 이동. 이에 따라 "BPFdoor/Rekoobe/AVERAT — 메일보안장비 위장 통신사 침투 캠페인"(추정 공개일 2026-10-05경, 불확실한 추정치)이 전일 예고대로 금일부터 "최근 캠페인" 절에서 제외됨(삭제 아님 — [`snapshots/2026-12-03.md`](2026-12-03.md) 등 과거 스냅샷에 전문 보존). 나머지 8건은 모두 창 내 유지
-- 7일 창(🔥) 변동: 7일 창이 2026-11-27~2026-12-04로 이동. Storm-0940/ARTEX(최신 1차 출처 2026-11-29, 경과 5일)는 창 내 유지로 🔥 지속. 나머지 7건은 모두 7일 창 밖으로 변동 없음
-- 비고: Microsoft 2026-12-02 신규 게시물("Unpacking the SoftwareOK Attack Chain")을 재페치해 검토했으나 원문이 명시적으로 "not attributed this activity to a named threat actor"라고 밝혀 국가 귀속이 전혀 없어(중국 포함) 수록 기준 미충족으로 미채택. www.bitdefender.com(Salt Typhoon 아제르바이잔 1차 출처), www.crowdstrike.com(VAPOR PANDA 1차 출처) 보강 접근 시도 둘 다 ENOTFOUND로 차단되어 미확보. WebSearch 6건(정기) + 보강 3건, WebFetch 5건(성공 3 — GTIG·Microsoft 블로그 목록, SoftwareOK 게시물 / 실패 2 — bitdefender.com, crowdstrike.com) 수행.
+- 60일 창 변동: 창이 2026-10-05~에서 2026-10-06~로 1일 이동. 현재 수록된 8건 모두 2026-10-08 이후 공개·관측이므로 창 내 유지, 제외되는 캠페인 없음
+- 7일 창(🔥) 변동: 7일 창이 2026-11-28~2026-12-05로 이동. Storm-0940/ARTEX(최신 1차 출처 2026-11-29, 경과 6일)는 창 내 유지로 🔥 지속. 나머지 7건은 모두 7일 창 밖으로 변동 없음
+- 비고: Microsoft 2026-12-01 신규 게시물("Threat actors use AI-assisted framework to target Linux systems", CyberStrikeAI)을 재페치해 검토했으나 전체 활동에 중국·국가 귀속 표현이 전혀 없어 수록 기준 미충족으로 미채택. Microsoft 2026-12-03 "What's new in Microsoft Security"는 제품 공지 성격으로 미채택. unit42.paloaltonetworks.com(Unit 42 China 태그 목록), research.checkpoint.com(CopperDragon/Sparrow 1차 출처) 보강 접근 시도 둘 다 ENOTFOUND로 차단되어 미확보. WebSearch 6건(정기) 수행, WebFetch 5건(성공 3 — GTIG·Microsoft 블로그 목록, CyberStrikeAI 게시물 / 실패 2 — unit42.paloaltonetworks.com, research.checkpoint.com) 수행.
 
 ## 차단 운영 포맷 (복붙용)
 
@@ -196,7 +196,7 @@ www.twisinbeth.com
 
 ## 출처
 - [GTIG 블로그 목록](https://cloud.google.com/blog/topics/threat-intelligence) — Google GTIG/Mandiant — 상시 갱신 — fetched(금일, 목록 확인용 — 전일 이후 신규 게시물 없음)
-- [Microsoft Security Blog 목록](https://www.microsoft.com/en-us/security/blog/) — Microsoft — 상시 갱신 — fetched(금일, 목록 확인용 — 신규 게시물 2건 확인)
-- [Microsoft — Unpacking the SoftwareOK Attack Chain: A Python RAT and Native Backdoor](https://www.microsoft.com/en-us/security/blog/2026/12/02/unpacking-the-softwareok-attack-chain-a-python-rat-and-native-backdoor/) — Microsoft — 2026-12-02 — fetched(금일, 국가 귀속 전무로 미채택)
-- www.bitdefender.com — Salt Typhoon 아제르바이잔 캠페인 1차 출처 — Bitdefender — 2026-05경 — blocked(ENOTFOUND, 금일 신규 시도)
-- www.crowdstrike.com — VAPOR PANDA 1차 출처 — CrowdStrike — 2026-10-29경 — blocked(ENOTFOUND, 금일 신규 시도)
+- [Microsoft Security Blog 목록](https://www.microsoft.com/en-us/security/blog/) — Microsoft — 상시 갱신 — fetched(금일, 목록 확인용 — 신규 게시물 3건 확인)
+- [Microsoft — Threat actors use AI-assisted framework to target Linux systems](https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike/) — Microsoft — 2026-12-01 — fetched(금일, 국가 귀속 전무로 미채택)
+- unit42.paloaltonetworks.com — Palo Alto Unit 42 China 태그 목록 — Palo Alto Networks — 상시 갱신 — blocked(ENOTFOUND, 금일 신규 시도)
+- research.checkpoint.com — CopperDragon/Sparrow 계열 1차 출처 — Check Point Research — 2026-11-10경 — blocked(ENOTFOUND, 금일 신규 시도)
