@@ -1,23 +1,17 @@
-# China State APT Campaign Snapshot — 2026-12-09 UTC
+# China State APT Campaign Snapshot — 2026-12-10 UTC
 
 ## 수집 상태
-- 페치 성공: [GTIG 블로그 목록 페이지](https://cloud.google.com/blog/topics/threat-intelligence)(신규 게시물 확인용, 금일); [Microsoft Security Blog 목록 페이지](https://www.microsoft.com/en-us/security/blog/)(신규 게시물 확인용, 금일); [GTIG — Shutting the Door on the XCPE Botnet](https://cloud.google.com/blog/topics/threat-intelligence/shutting-the-door-on-the-xcpe-botnet)(China 귀속 여부 확인, 금일 신규); [Microsoft — Threat actors use AI-assisted framework to target Linux systems (CyberStrikeAI)](https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike/)(China 귀속 여부 확인, 금일 신규); [GTIG — COLD RELIC: A Case Study in Impersonation and Compromise](https://cloud.google.com/blog/topics/threat-intelligence/cold-relic-a-case-study-in-impersonation-and-compromise)(China 귀속 여부 확인, 금일 신규); [GTIG/Mandiant — Defending Against Active Exploitation of Citrix NetScaler ADC and Gateway Appliances](https://cloud.google.com/blog/topics/threat-intelligence/defending-against-active-exploitation-of-citrix-netscaler-adc-and-gateway-appliances)(China 귀속 여부 확인, 금일 신규)
-- 페치 차단(ENOTFOUND): www.nextgov.com(Volt Typhoon "Silent Train" 네트워크 후속 보도 보강 시도, 신규 시도), documents.trendmicro.com(APT Activity Roundup 2026 PDF 보강 시도, 신규 시도)
+- 페치 성공: [GTIG 블로그 목록 페이지](https://cloud.google.com/blog/topics/threat-intelligence)(신규 게시물 확인용, 금일); [Microsoft Security Blog 목록 페이지](https://www.microsoft.com/en-us/security/blog/)(신규 게시물 확인용, 금일); [Microsoft — Unpacking the SoftwareOK attack chain: A Python RAT and native backdoor](https://www.microsoft.com/en-us/security/blog/2026/12/02/unpacking-the-softwareok-attack-chain-a-python-rat-and-native-backdoor/)(China 귀속 여부 확인, 금일 신규)
+- 페치 차단(ENOTFOUND): unit42.paloaltonetworks.com(Unit 42 군사 표적 첩보 캠페인 보강 시도, 신규 시도), blog.talosintelligence.com(Cisco Talos 블로그 목록 확인 시도, 신규 시도), www.trendmicro.com(2026 H1 APT Report 보강 시도, 신규 시도)
 - 검증된 IOC: 신규 0개(누적 도메인 35·IP 42, 변동 없음) / 미검증 IOC: 신규 0개(누적 도메인 0·IP 0) / 신규 CVE: 0건(누적 29건, 검증 13/미검증 16)
 
-6개 정기 WebSearch 쿼리(IOC, Typhoon 계열, APT31/40/41, Mustang Panda/i-Soon/Chengdu 404, CISA PRC 권고, PLA SSF/Cyberspace Force)를 수행했습니다. 검색 결과는 전부 60일 창 밖의 과거 자료(Salt Typhoon/Azerbaijan 2025-12~2026-02, Mustang Panda PlugX Diplomacy 2025-12~2026-01 및 2026-06 India 캠페인, CISA/NCSC 공동권고 2026-04-23, QTFY 권고 2026-08-26, Haidian/PLA Cyberspace Force 보도 2026-08-18 등)이거나 기존에 이미 반영된 캠페인(Storm-0940/ARTEX, ARMORY CASTLE, UAT-11473/KeyDrift, Volt Typhoon "Silent Train" 등)의 재보도였습니다.
+6개 정기 WebSearch 쿼리(IOC, Typhoon 계열, APT31/40/41, Mustang Panda/i-Soon/Chengdu 404, CISA PRC 권고, PLA SSF/Cyberspace Force)를 수행했습니다. 검색 결과는 전부 60일 창 밖의 과거 자료(Salt Typhoon/Azerbaijan 2025-12~2026-02, Mustang Panda PlugX Diplomacy 2025-12~2026-01, CISA/ACSC AA26-281A 2026-10-08, JCSA-20260826-01, GRIDTIDE/UNC2814 2026-02, Dutch MIVD PLA Cyberspace Force 보도 등)이거나 기존에 이미 반영된 캠페인(Storm-0940/ARTEX, ARMORY CASTLE, LEAKY CASTLE/CAIRN/PentAGI, VAPOR PANDA, CopperDragon 3클러스터, UAT-11473/KeyDrift 등)의 재보도였습니다.
 
-GTIG·Microsoft 블로그 목록을 재확인해 전일(2026-12-08) 이후 신규 게시물을 확인했습니다. Microsoft 목록에서 신규 게시물 1건 발견 — "ClickFix campaign targets crypto users with AI coding agent"(2026-12-08). 제목·요약에 중국·국가배후 서술이 없어 본문 페치는 수행하지 않았습니다(예산 소진). GTIG 목록에서는 발행일 표기가 없어 신규 여부를 제목만으로 판단할 수 없었으나, 목록에 노출된 항목 중 기존 미반영 4건(XCPE Botnet, CyberStrikeAI Linux 프레임워크, COLD RELIC, Citrix NetScaler 공동이용 방어)의 China 귀속 여부를 1차 출처에서 직접 확인했습니다.
+GTIG·Microsoft 블로그 목록을 재확인해 전일(2026-12-09) 확인 이후 신규/미검토 게시물을 확인했습니다. Microsoft 목록에서 미검토 게시물 1건 발견 — "Unpacking the SoftwareOK attack chain: A Python RAT and native backdoor"(2026-12-02, Q-Dir/DesktopOK 업데이트 채널 공급망 변조를 통한 Python RAT·네이티브 백도어 배포). 본문을 직접 확인한 결과 원문 인용 "Microsoft has not attributed this activity to a named threat actor"로 귀속 서술 전무하여 China 캠페인 기준 미충족으로 제외. GTIG 목록에는 2026-12-09 확인 시점 이후 신규 항목이 없었습니다(동일 11건 유지).
 
-**신규 확인 결과 — 전부 China 귀속 아님, 본문에서 제외**:
-- **XCPE Botnet**(GTIG, 2026-11-02 공개): 원문 인용 "We assess with high confidence that the backdoor and botnet were intentionally developed, deployed, and operated for financial gain by Videostrong Technology Co., an Android OEM/ODM." — 금전적 동기의 OEM 공급망 백도어로, 국가배후 서술 없음. China 캠페인 기준 미충족으로 제외.
-- **CyberStrikeAI Linux 프레임워크 악용**(Microsoft, 2026-12-01 공개): 원문은 공격자를 "threat actor–controlled CyberStrikeAI instance"로만 서술, 국가·그룹 귀속 전무. 제외.
-- **COLD RELIC**(GTIG): 원문 "a Russian state-sponsored threat group"으로 서술, 미 DOJ는 러시아 FSB 소속으로 평가 — China 무관. 제외.
-- **Citrix NetScaler ADC/Gateway 공동이용 방어**(GTIG/Mandiant): 원문에 그룹명·국가귀속 전무("the threat actor"로만 서술). 제외.
+보강 시도로 unit42.paloaltonetworks.com(군사 표적 첩보 캠페인 보강), blog.talosintelligence.com(블로그 목록 신규 확인), www.trendmicro.com(2026 H1 APT Report 보강) 접근을 시도했으나 전부 ENOTFOUND로 차단되어 미확보했습니다.
 
-보강 시도로 www.nextgov.com(Volt Typhoon "Silent Train" 신규 인프라 보도, 2026-10)과 documents.trendmicro.com(APT Activity Roundup 2026 PDF) 접근을 시도했으나 전부 ENOTFOUND로 차단되어 미확보했습니다.
-
-## 최근 캐페인 (최근 60일, 2026-10-10~)
+## 최근 캠페인 (최근 60일, 2026-10-11~)
 
 ### Storm-0940(UNC7228) — ARTEX AI 에이전트 기반 ConnectWise 공급망 침해, M365 테넌트 대량 표적화 + ARTEX 금융권 확산 동향
 - 귀속: 귀속 미확인 — 원문 인용: "China-state aligned actor"(Microsoft, 검증) / "PRC-nexus actor STORM-0940"(GTIG 인용, 검증). PLA/MSS 명시 없음.
@@ -64,7 +58,7 @@ GTIG·Microsoft 블로그 목록을 재확인해 전일(2026-12-08) 이후 신�
 - 대상: 우주·위성 서비스, 국방·항공우주 기술, 정책 연구기관
 - 초기 침투: CVE-2026-20127(Cisco Catalyst SD-WAN Controller, vSmart/vBond 인증 우회, CVSS 10.0)
 - 주요 도구/멀웨어: KeyDrift 프레임워크 — PolyFlame(`libdssl.so`), LittleFilch(OpenSSL `SSL_read` 후킹)
-- 관측 시점: 활동 "historical", 공개 2026-10-28(Cisco Talos). 금일 www.nextgov.com(Volt Typhoon "Silent Train" 신규 인프라 보도) 보강 시도했으나 ENOTFOUND로 미확보
+- 관측 시점: 활동 "historical", 공개 2026-10-28(Cisco Talos). 금일 blog.talosintelligence.com(Volt Typhoon "Silent Train" 관련 블로그 목록) 보강 시도했으나 ENOTFOUND로 미확보
 - 출처: 검색 결과만 확인 — Cisco Talos(차단), Lumen(차단), 재보도(일부 차단)
 
 ## 그룹 별칭 매핑
@@ -80,7 +74,7 @@ GTIG·Microsoft 블로그 목록을 재확인해 전일(2026-12-08) 이후 신�
 신규 없음. 전체 목록은 [`blocklists/ips.txt`](../blocklists/ips.txt) 참조.
 
 ## 파일 해시 (61, 누적)
-신규 없음. 기존 61건은 이전 스냅샷([`snapshots/2026-08-27.md`](2026-08-27.md), [`snapshots/2026-08-28.md`](2026-08-28.md), [`snapshots/2026-09-03.md`](2026-09-03.md), [`snapshots/2026-09-07.md`](2026-09-07.md), [`snapshots/2026-09-25.md`](2026-09-25.md), [`snapshots/2026-10-01.md`](2026-10-01.md), [`snapshots/2026-10-16.md`](2026-10-16.md)) 참조.
+신규 없음. 기존 61건은 이전 스냅샷([`snapshots/2026-08-27.md`](2026-08-27.md), [`snapshots/2026-08-28.md`](2026-08-28.md), [`snapshots/2026-09-03.md`](2026-09-03.md), [`snapshots/2026-09-07.md`](2026-09-07.md), [`snapshots/2026-09-25.md`](2026-09-25.md), [`snapshots/2026-10-01.md`](2026-10-01.md), [`snapshots/2026-10-16.md`](2026-10-16.md)) 참조. 금일 확인한 "SoftwareOK attack chain" 해시(China 귀속 아님)는 포함하지 않음.
 
 ## 호스트 IOC · LOTL 아티팩트
 신규 없음. 기존 항목은 [`snapshots/2026-09-07.md`](2026-09-07.md), [`snapshots/2026-10-16.md`](2026-10-16.md), [`snapshots/2026-11-03.md`](2026-11-03.md), [`snapshots/2026-11-21.md`](2026-11-21.md) 참조.
@@ -93,9 +87,9 @@ GTIG·Microsoft 블로그 목록을 재확인해 전일(2026-12-08) 이후 신�
 - 승격(미검증→검증): 없음
 - 귀속 변경: 없음
 - 신규 그룹: 없음
-- 60일 창 변동: 창이 2026-10-09~에서 2026-10-10~로 1일 이동. 현재 반영된 7건 캠페인 모두 2026-10-17 이후 공개·관측이므로 창 내 유지, 제외되는 캠페인 없음
-- 7일 창(🔥) 변동: 7일 창이 2026-12-02~2026-12-09로 이동. 창 내에 공개·관측된 China 귀속 캠페인 없음(가장 최근 1차 출처는 Storm-0940/ARTEX의 2026-11-29). 🔥 표시 캠페인 없음
-- 비고: GTIG·Microsoft 블로그 목록 재확인 결과, Microsoft 목록에서 신규 게시물 1건("ClickFix campaign targets crypto users with AI coding agent", 2026-12-08) 발견했으나 제목·요약상 중국 귀속 서술 없어 본문 미페치. GTIG 목록에 노출된 기존 미검토 4건(XCPE Botnet, CyberStrikeAI Linux 프레임워크, COLD RELIC, Citrix NetScaler 공동방어)을 1차 출처에서 직접 확인한 결과 전부 China 귀속 아님(각각 금전적 동기 OEM 백도어, 귀속 미기재, 러시아 FSB, 귀속 미기재)으로 확인되어 본문에서 제외. www.nextgov.com(Volt Typhoon "Silent Train" 후속 보도), documents.trendmicro.com(APT Activity Roundup 2026 PDF) 신규 접근을 시도했으나 전부 ENOTFOUND로 차단되어 미확보. WebSearch 8건(정기 6건 + 블로그 목록 탐색 2건) 수행, WebFetch 8건(성공 6 — GTIG·Microsoft 블로그 목록, XCPE Botnet, CyberStrikeAI, COLD RELIC, Citrix NetScaler / 실패 2 — www.nextgov.com, documents.trendmicro.com) 수행.
+- 60일 창 변동: 창이 2026-10-10~에서 2026-10-11~로 1일 이동. 현재 반영된 6건 캠페인 모두 2026-10-21 이후 공개·관측이므로 창 내 유지, 제외되는 캠페인 없음
+- 7일 창(🔥) 변동: 7일 창이 2026-12-03~2026-12-10으로 이동. 창 내에 공개·관측된 China 귀속 캠페인 없음(가장 최근 1차 출처는 Storm-0940/ARTEX의 2026-11-29). 🔥 표시 캠페인 없음
+- 비고: GTIG·Microsoft 블로그 목록 재확인 결과, Microsoft 목록에서 미검토 게시물 1건("Unpacking the SoftwareOK attack chain", 2026-12-02)을 금일 1차 출처에서 직접 확인했으나 "Microsoft has not attributed this activity to a named threat actor"로 귀속 전무하여 China 캠페인 기준 미충족으로 제외. GTIG 목록은 2026-12-09 확인 시점과 동일(신규 없음). unit42.paloaltonetworks.com, blog.talosintelligence.com, www.trendmicro.com 신규 접근을 시도했으나 전부 ENOTFOUND로 차단되어 미확보. WebSearch 8건(정기 6건 + 블로그 목록 탐색 2건) 수행, WebFetch 6건(성공 3 — GTIG·Microsoft 블로그 목록, SoftwareOK attack chain / 실패 3 — unit42.paloaltonetworks.com, blog.talosintelligence.com, www.trendmicro.com) 수행.
 
 ## 차단 운영 포맷 (복붙용)
 
@@ -185,12 +179,9 @@ www.twisinbeth.com
 ```
 
 ## 출처
-- [GTIG 블로그 목록](https://cloud.google.com/blog/topics/threat-intelligence) — Google GTIG/Mandiant — 상시 갱신 — fetched(금일, 목록 확인용)
-- [Microsoft Security Blog 목록](https://www.microsoft.com/en-us/security/blog/) — Microsoft — 상시 갱신 — fetched(금일, 목록 확인용 — 신규 게시물 1건 확인, China 무관)
-- [GTIG — Shutting the Door on the XCPE Botnet](https://cloud.google.com/blog/topics/threat-intelligence/shutting-the-door-on-the-xcpe-botnet) — GTIG — 2026-11-02 — fetched(금일, China 귀속 아님으로 확인 — 제외)
-- [Microsoft — Threat actors use AI-assisted framework to target Linux systems](https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike/) — Microsoft — 2026-12-01 — fetched(금일, 귀속 미기재로 확인 — 제외)
-- [GTIG — COLD RELIC: A Case Study in Impersonation and Compromise](https://cloud.google.com/blog/topics/threat-intelligence/cold-relic-a-case-study-in-impersonation-and-compromise) — GTIG — 2026 — fetched(금일, 러시아 귀속으로 확인 — 제외)
-- [GTIG/Mandiant — Defending Against Active Exploitation of Citrix NetScaler ADC and Gateway Appliances](https://cloud.google.com/blog/topics/threat-intelligence/defending-against-active-exploitation-of-citrix-netscaler-adc-and-gateway-appliances) — Mandiant — 2026 — fetched(금일, 귀속 미기재로 확인 — 제외)
-- www.nextgov.com — "China's 'Volt Typhoon' quietly built another hacking network following US crackdown, new findings say" — Nextgov — 2026-10 — blocked(ENOTFOUND, 금일 신규 시도)
-- documents.trendmicro.com — "APT Activity Roundup 2026" — Trend Micro — 2026 — blocked(ENOTFOUND, 금일 신규 시도)
-</content>
+- [GTIG 블로그 목록](https://cloud.google.com/blog/topics/threat-intelligence) — Google GTIG/Mandiant — 상시 갱신 — fetched(금일, 목록 확인용 — 신규 게시물 없음)
+- [Microsoft Security Blog 목록](https://www.microsoft.com/en-us/security/blog/) — Microsoft — 상시 갱신 — fetched(금일, 목록 확인용 — 미검토 게시물 1건 확인, China 무관으로 확인)
+- [Microsoft — Unpacking the SoftwareOK attack chain: A Python RAT and native backdoor](https://www.microsoft.com/en-us/security/blog/2026/12/02/unpacking-the-softwareok-attack-chain-a-python-rat-and-native-backdoor/) — Microsoft — 2026-12-02 — fetched(금일, 귀속 미기재로 확인 — 제외)
+- unit42.paloaltonetworks.com — Unit 42 군사 표적 첩보 캠페인 보강 시도 — Palo Alto Networks — blocked(ENOTFOUND, 금일 신규 시도)
+- blog.talosintelligence.com — Cisco Talos 블로그 목록 확인 시도 — Cisco Talos — blocked(ENOTFOUND, 금일 신규 시도)
+- www.trendmicro.com — "2026 H1 APT Report" 보강 시도 — Trend Micro — blocked(ENOTFOUND, 금일 신규 시도)
