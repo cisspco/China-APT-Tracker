@@ -1,17 +1,17 @@
-# China State APT Campaign Snapshot — 2026-12-16 UTC
+# China State APT Campaign Snapshot — 2026-12-17 UTC
 
 ## 수집 상태
-- 페치 성공: [GTIG 블로그 목록 페이지](https://cloud.google.com/blog/topics/threat-intelligence)(신규 게시물 확인용, 금일); [Microsoft Security Blog 목록 페이지](https://www.microsoft.com/en-us/security/blog/)(신규 게시물 확인용, 금일); [Microsoft — Critical ASP.NET and IIS vulnerabilities: Exploitation, mitigation, and Microsoft Defender guidance](https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/)(2026-12-11 게시물, 금일 본문 확인 — CVE-2026-142748(NemesIIS, ASP.NET/.NET Framework RCE)·CVE-2026-105519(IIS 접근제한 우회) 익스플로잇에 ARTEX "agentic offensive framework(AOF)" 사용을 서술하고 중국어권 느낌의 C2 도메인(i.jiancai008[.]com 등)을 제시하나, 본문 전체에 China/PRC/Typhoon/APT 등 국가 귀속 표현이 전혀 없어("unidentified frameworks"로만 서술) 반영 제외)
-- 페치 차단(ENOTFOUND, 세션 네트워크 허용 목록 밖): www.nextgov.com(Volt Typhoon "Silent Train" 봇넷 재건 기사, 신규 프로브), www.scworld.com(Salt Typhoon 주방위군 네트워크 침투 기사, 신규 프로브), www.csoonline.com(Volt Typhoon 봇넷 재공격 기사, 신규 프로브), www.helpnetsecurity.com(Volt Typhoon Silent Train 릴레이망 기사, 신규 프로브), www.bleepingcomputer.com(China 관련 최신 기사 목록 확인용, 신규 프로브)
+- 페치 성공: [GTIG 블로그 목록 페이지](https://cloud.google.com/blog/topics/threat-intelligence)(신규 게시물 확인용, 금일); [Microsoft Security Blog 목록 페이지](https://www.microsoft.com/en-us/security/blog/)(신규 게시물 확인용, 금일)
+- 페치 차단(ENOTFOUND, 세션 네트워크 허용 목록 밖): deepstrike.io(Volt Typhoon 개관 블로그, 신규 프로브), www.uscc.gov(Joseph Lin 증언 PDF, 신규 프로브)
 - 검증된 IOC: 신규 0개(누적 도메인 35·IP 60) / 미검증 IOC: 신규 0개(누적 도메인 0·IP 0) / 신규 CVE: 0건(누적 30건, 검증 14/미검증 16)
 
-6개 정기 WebSearch 쿼리(IOC, Typhoon 계열, APT31/40/41, Mustang Panda/i-Soon/Chengdu 404, CISA PRC 권고, PLA 사이버공간부대)와 GTIG·Microsoft `site:` 보강 쿼리 2건을 수행했습니다. 검색에서 Volt Typhoon의 "Silent Train" 봇넷 재건(Nextgov, SecurityScorecard, 2026-10 추정), Salt Typhoon 주방위군 네트워크 침투(SC World), Volt Typhoon 봇넷 재공격(CSO Online, 2026-02경 Dragos 보도 재인용 추정) 등 복수 후보를 식별했으나 1차 출처 전량 세션 네트워크 허용 목록 밖(ENOTFOUND)으로 본문을 확보하지 못해 채택 보류(미검증으로도 반영하지 않음 — 구체 IOC·CVE가 검색 스니펫에 노출되지 않아 미검증 항목 추가 기준도 미충족). 그 외 결과는 전부 60일 창 밖의 과거 자료이거나 기존에 이미 반영된 캠페인(PLUME CASTLE, Storm-0940/ARTEX, ARMORY CASTLE, LEAKY CASTLE/CAIRN, CopperDragon/Sparrow 생태계, VAPOR PANDA, UAT-11473/KeyDrift)의 재보도였습니다. 신규 China-nexus 캠페인은 확인되지 않았습니다.
+6개 정기 WebSearch 쿼리(IOC, Typhoon 계열, APT31/40/41, Mustang Panda/i-Soon/Chengdu 404, CISA PRC 권고, PLA 사이버공간부대)를 수행했습니다. 검색에서 노출된 후보는 전부 기존에 이미 반영되었거나 반복적으로 미채택 처리된 항목이었습니다: Volt Typhoon "Silent Train" 봇넷 재건(Nextgov, SecurityScorecard/Lumen), Salt Typhoon 주방위군 네트워크 침투(SC World), Volt Typhoon 봇넷 재공격(CSO Online), UAT-11473/KeyDrift의 Silent Train 인프라 중첩(Cisco Talos, 기존 미검증 반영됨), Salt Typhoon 아제르바이잔 에너지기업 캠페인(Bitdefender, 60일 창 밖), Mustang Panda 인도 금융권·한국 정계 확대(Acronis, 신규지만 구체 IOC·CVE 미노출), APT41/ShadowPad 해운·물류·자동차 섹터 침해(Mandiant 재인용, SecurityWeek/Register, 원문 미확보), CISA AA26-281A(Integrity Technology Group, 기존 미검증 반영됨). 신규 1차 출처나 신규 구체 IOC는 확보하지 못했습니다.
 
-GTIG·Microsoft 블로그 목록을 재확인해 전일(2026-12-15) 확인 이후 신규/미검토 게시물을 확인했습니다. GTIG 목록에는 2026-12-10 PLUME CASTLE 게시물 이후 신규 게시물이 없었습니다(목록 11건, 변동 없음). Microsoft 목록에서 신규 게시물 1건 확인 — "Critical ASP.NET and IIS vulnerabilities"(2026-12-11, 어제 미검토 상태였던 게시물). 본문을 직접 확인한 결과 ARTEX AOF를 이용한 CVE-2026-142748/CVE-2026-105519 익스플로잇을 서술하나 China/PRC 등 어떤 국가 귀속·그룹명도 명시하지 않아("unidentified frameworks") 반영 제외(귀속 규율 적용). 전일 이미 검토·제외된 "Agentic offensive framework used in software supply chain attack"(12-14)·"Beyond patching"(12-11)·"ShadowWraith & FrostyMorph"(12-11, Russian Secret Blizzard)는 금일 재확인 불필요.
+GTIG·Microsoft 블로그 목록을 재확인한 결과, 전일(2026-12-16) 대비 변동이 없습니다. GTIG 목록은 2026-12-10 PLUME CASTLE 게시물 이후 신규 게시물 없음(11건, 동일). Microsoft 목록도 전일과 동일한 게시물 구성이며, 전일 이미 검토·제외된 "Critical ASP.NET and IIS vulnerabilities"(12-11, China 귀속 없음)·"Agentic offensive framework used in software supply chain attack"(12-14)·"Beyond patching"(12-11)·"ShadowWraith & FrostyMorph"(12-11, Russian Secret Blizzard)는 금일 재확인 불필요로 판단, 재페치하지 않았습니다.
 
-신규 벤더 도메인 리치버빌리티 프로브 5건 수행 — www.nextgov.com, www.scworld.com, www.csoonline.com, www.helpnetsecurity.com, www.bleepingcomputer.com — 전부 ENOTFOUND로 세션 네트워크 허용 목록 밖임을 확인. Volt Typhoon "Silent Train" 봇넷 재건·Salt Typhoon 주방위군 침투 등 유력 후보의 원문은 이번에도 확보하지 못해 미채택 유지.
+신규 벤더 도메인 리치버빌리티 프로브 2건 수행 — deepstrike.io(Volt Typhoon 개관 블로그), www.uscc.gov(2026-04 Joseph Lin 미중경제안보검토위원회 증언 PDF) — 둘 다 ENOTFOUND로 세션 네트워크 허용 목록 밖임을 확인.
 
-## 최근 캠페인 (최근 60일, 2026-10-17~)
+## 최근 캠페인 (최근 60일, 2026-10-18~)
 
 ### PLUME CASTLE(구 UNC6851) — NetScaler·SharePoint 제로데이 경유 FLASHHILL 부트킷 + COLDSTART 메모리상주 프레임워크 🔥
 - 귀속: 귀속 미확인 — 원문 인용: "a suspected People's Republic of China (PRC)-nexus cyber espionage cluster PLUME CASTLE (formerly tracked as UNC6851)" (GTIG, 검증). PLA/MSS 명시 없음. Microsoft가 추적하는 Storm-2562와 활동 중첩(원문 명시).
@@ -87,8 +87,6 @@ GTIG·Microsoft 블로그 목록을 재확인해 전일(2026-12-15) 확인 이�
 ## 호스트 IOC · LOTL 아티팩트
 신규 없음. 기존 항목은 [`snapshots/2026-09-07.md`](2026-09-07.md), [`snapshots/2026-10-16.md`](2026-10-16.md), [`snapshots/2026-11-03.md`](2026-11-03.md), [`snapshots/2026-11-21.md`](2026-11-21.md), [`snapshots/2026-12-11.md`](2026-12-11.md) 참조.
 
-참고(미반영): 2026-12-11 Microsoft "Critical ASP.NET and IIS vulnerabilities" 게시물에 ARTEX "agentic offensive framework" 경유 CVE-2026-142748(NemesIIS, ASP.NET/.NET RCE)·CVE-2026-105519(IIS 접근제한 우회) 익스플로잇 및 구체 IOC(도메인 i.jiancai008[.]com 등 5건, IP 2건, SHA-256 4건, 파일명·예약작업명)가 상세히 기재되어 있으나, 본문이 행위자를 "unidentified frameworks"로만 서술하고 China/PRC/Typhoon/APT 등 국가 귀속을 전혀 명시하지 않아 반영 제외(귀속 규율 적용).
-
 ## 이번 실행 변경사항
 - 신규 캠페인: 없음
 - 신규 IOC: 없음
@@ -96,9 +94,9 @@ GTIG·Microsoft 블로그 목록을 재확인해 전일(2026-12-15) 확인 이�
 - 제거: 없음(모든 기존 IOC·CVE·그룹은 cumulative 파일에 보존)
 - 승격(미검증→검증): 없음
 - 귀속 변경: 없음
-- 60일 창 변동: 창이 2026-10-16~에서 2026-10-17~로 1일 이동. 현재 반영된 7건 캠페인 모두 2026-10-21 이후 공개·관측이므로 창 내 유지, 제외되는 캠페인 없음
-- 7일 창(🔥) 변동: 7일 창이 2026-12-09~2026-12-16으로 이동. PLUME CASTLE(GTIG, 2026-12-10 공개)이 창 내 유지 — 🔥 유지
-- 비고: GTIG 블로그 목록은 전일 대비 신규 게시물 없음(11건, 변동 없음). Microsoft 블로그 목록에서 신규 게시물 1건 확인 — "Critical ASP.NET and IIS vulnerabilities"(2026-12-11), 본문 확인 결과 ARTEX AOF 경유 2개 CVE 및 구체 IOC가 기재되어 있으나 China/PRC 등 국가 귀속·그룹명이 전혀 없어("unidentified frameworks") 반영 제외. 신규 벤더 도메인 리치버빌리티 프로브 5건(www.nextgov.com, www.scworld.com, www.csoonline.com, www.helpnetsecurity.com, www.bleepingcomputer.com) 모두 세션 네트워크 허용 목록 밖(ENOTFOUND)으로 확인 — Volt Typhoon "Silent Train" 봇넷 재건설(Nextgov/SecurityScorecard), Salt Typhoon 주방위군 네트워크 침투(SC World), Volt Typhoon 봇넷 재공격(CSO Online) 등 검색 스니펫에서 식별한 후보들의 원문을 확보하지 못해 전부 미채택(구체 IOC·CVE가 스니펫에 노출되지 않아 미검증 항목으로도 미반영). 6개 정기 WebSearch 쿼리 수행 결과 그 외 신규 캠페인 없음. WebFetch 8건 수행(성공 3 — GTIG 블로그 목록, Microsoft 블로그 목록, Microsoft ASP.NET/IIS 게시물 본문 / 실패 5 — www.nextgov.com, www.scworld.com, www.csoonline.com, www.helpnetsecurity.com, www.bleepingcomputer.com, 전부 ENOTFOUND).
+- 60일 창 변동: 창이 2026-10-17~에서 2026-10-18~로 1일 이동. 현재 반영된 7건 캠페인 모두 2026-10-21 이후 공개·관측이므로 창 내 유지, 제외되는 캠페인 없음
+- 7일 창(🔥) 변동: 7일 창이 2026-12-10~2026-12-17로 이동. PLUME CASTLE(GTIG, 2026-12-10 공개)이 창의 경계값(정확히 7일 전)으로 유지 — 🔥 유지, 다음 실행부터 제외 예정
+- 비고: GTIG 블로그 목록은 전일 대비 신규 게시물 없음(11건, 변동 없음). Microsoft 블로그 목록도 전일과 동일한 구성이며 전일 이미 검토·제외 처리된 게시물 4건은 재검토하지 않음. 6개 정기 WebSearch 쿼리 수행 결과 신규 1차 출처나 신규 캠페인 없음 — 노출된 후보 전부 기존 반영 또는 기존 미채택 사유와 동일(Volt Typhoon Silent Train 재건, Salt Typhoon 주방위군 침투, Mustang Panda 인도/한국 확대, APT41/ShadowPad 해운·물류, Bitdefender Salt Typhoon 아제르바이잔(60일 창 밖)). 신규 벤더 도메인 리치버빌리티 프로브 2건(deepstrike.io, www.uscc.gov) 모두 ENOTFOUND. WebFetch 4건 수행(성공 2 — GTIG 블로그 목록, Microsoft 블로그 목록 / 실패 2 — deepstrike.io, www.uscc.gov).
 
 ## 차단 운영 포맷 (복붙용)
 
@@ -207,8 +205,7 @@ www.twisinbeth.com
 
 ## 출처
 - [GTIG 블로그 목록](https://cloud.google.com/blog/topics/threat-intelligence) — Google GTIG/Mandiant — 상시 갱신 — fetched(금일, 목록 확인용 — 신규 게시물 없음)
-- [Microsoft Security Blog 목록](https://www.microsoft.com/en-us/security/blog/) — Microsoft — 상시 갱신 — fetched(금일, 목록 확인용 — 신규 게시물 1건 확인, China 무관으로 확인)
-- [Microsoft — Critical ASP.NET and IIS vulnerabilities: Exploitation, mitigation, and Microsoft Defender guidance](https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/) — Microsoft — 2026-12-11 — fetched(금일, China 귀속 없음 확인, 반영 제외)
+- [Microsoft Security Blog 목록](https://www.microsoft.com/en-us/security/blog/) — Microsoft — 상시 갱신 — fetched(금일, 목록 확인용 — 전일과 동일 구성)
 - [GTIG — From Edge Appliances to Fileless Windows Residency: PLUME CASTLE](https://cloud.google.com/blog/topics/threat-intelligence/from-edge-appliances-to-fileless-windows-residency-plume-castle-deploys-flashhill-bootkit-and-coldstart-memory-only-framework) — Google GTIG — 2026-12-10 — fetched(이전 실행)
 - [Microsoft — Storm-0940 uses ARTEX agentic AI, ConnectWise supply chain compromise](https://www.microsoft.com/en-us/security/blog/2026/10/21/storm-0940-uses-artex-agentic-ai-connectwise-supply-chain-compromise/) — Microsoft — 2026-10-21 — fetched(이전 실행)
 - [GTIG/Mandiant — ARTEX and Friends: Enter Agentic Offensive Frameworks](https://cloud.google.com/topics/threat-intelligence/artex-and-friends-enter-agentic-offensive-frameworks) — Google GTIG/Mandiant — 2026-10-30 — fetched(이전 실행)
