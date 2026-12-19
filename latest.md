@@ -1,17 +1,17 @@
-# China State APT Campaign Snapshot — 2026-12-18 UTC
+# China State APT Campaign Snapshot — 2026-12-19 UTC
 
 ## 수집 상태
-- 페치 성공: [GTIG 블로그 목록 페이지](https://cloud.google.com/blog/topics/threat-intelligence)(신규 게시물 확인용, 금일); [Microsoft Security Blog 목록 페이지](https://www.microsoft.com/en-us/security/blog/)(신규 게시물 확인용, 금일); [Microsoft — Agentic offensive framework used in software supply chain attack affecting hundreds](https://www.microsoft.com/en-us/security/blog/?p=148725)(AsyncAPI npm 공급망 공격, 2026-12-14 공개, 금일 신규 페치 — China/PRC 귀속 표현 없음, 행위자 미지정으로 미채택); [GTIG AI Threat Tracker — Agentic Threat Activity Crosses a Significant Threshold](https://cloud.google.com/blog/topics/threat-intelligence/agentic-threat-activity-crosses-a-significant-threshold)(2026-11-16, 재확인 — 기존 반영 LEAKY CASTLE/CAIRN/PentAGI 내용과 일치, 신규 사실 없음)
-- 페치 차단(ENOTFOUND, 세션 네트워크 허용 목록 밖): www.ic3.gov(AA26-281A 원문, Integrity Technology Group/Flax Typhoon 검증 시도, 신규 프로브), www.dragos.com(Flax Typhoon 미드스트림 파이프라인 블로그, 신규 프로브)
+- 페치 성공: [GTIG 블로그 목록 페이지](https://cloud.google.com/blog/topics/threat-intelligence)(신규 게시물 확인용, 금일 — 11건, 변동 없음); [Microsoft Security Blog 목록 페이지](https://www.microsoft.com/en-us/security/blog/)(신규 게시물 확인용, 금일 — 2026-12-18 게시물 2건까지 확인); [Microsoft — Beyond patching: Protecting your business against AI-enabled attacks like ARTEX](https://www.microsoft.com/en-us/security/blog/2026/12/11/beyond-patching-protecting-your-business-against-ai-enabled-attacks-like-artex/)(2026-12-11 공개, 금일 신규 페치 — CVE-2026-105519·CVE-2026-142748(NemesIIS) 언급되나 "used by both nation-state actors and cybercriminals"로만 서술, China/PRC/Typhoon/APT 등 국가 귀속 표현 전혀 없어 미채택, 기존 등재 CVE·그룹과 무관)
+- 페치 차단(ENOTFOUND, 세션 네트워크 허용 목록 밖): www.bleepingcomputer.com(신규 게시물 탐색 시도), www.darkreading.com(China-based threat group 캠페인 기사 원문 확인 시도), unit42.paloaltonetworks.com(군사 표적 첩보 캠페인 기사 원문 확인 시도)
 - 검증된 IOC: 신규 0개(누적 도메인 35·IP 60) / 미검증 IOC: 신규 0개(누적 도메인 0·IP 0) / 신규 CVE: 0건(누적 30건, 검증 14/미검증 16)
 
-6개 정기 WebSearch 쿼리(IOC, Typhoon 계열, APT31/40/41, Mustang Panda/i-Soon/Chengdu 404, CISA PRC 권고, PLA 사이버공간부대) 및 GTIG(`site:cloud.google.com`)·Microsoft(`site:microsoft.com`) 사이트 한정 검색을 수행했습니다. 검색에서 노출된 후보는 전부 기존에 이미 반영되었거나 반복적으로 미채택 처리된 항목이었습니다: Volt Typhoon "Silent Train" 봇넷 재건(Nextgov, SecurityScorecard/Lumen, 기존 미검증 반영됨), Salt Typhoon 주방위군 네트워크 침투(SC World), Volt Typhoon 봇넷 재공격(CSO Online), Flax Typhoon 미드스트림 파이프라인 중첩(Dragos, 2026-02, 60일 창 밖·원문 미확보), Salt Typhoon 아제르바이잔 에너지기업 캠페인(Bitdefender, 60일 창 밖), APT41/ShadowPad 해운·물류·자동차 섹터 침해(Mandiant 재인용, SecurityWeek/Register, 원문 미확보), CISA AA26-281A(Integrity Technology Group, 기존 미검증 반영됨). 신규 1차 출처나 신규 구체 IOC는 확보하지 못했습니다.
+6개 정기 WebSearch 쿼리(IOC, Typhoon 계열, APT31/40/41, Mustang Panda/i-Soon/Chengdu 404, CISA PRC 권고, PLA 사이버공간부대) 및 GTIG(`site:cloud.google.com`)·Microsoft(`site:microsoft.com`) 사이트 한정 검색을 수행했습니다. 검색에서 노출된 후보는 전부 기존에 이미 반영되었거나 반복적으로 미채택 처리된 항목과 동일했습니다: Volt Typhoon "Silent Train" 봇넷 재건(Nextgov/CSO Online/helpnetsecurity, 기존 미검증 반영됨), Salt Typhoon 주방위군 네트워크 침투(SC World) 및 아제르바이잔 에너지기업 캠페인(Bitdefender, 60일 창 밖), Flax Typhoon 미드스트림 파이프라인 중첩(Dragos, 2026-02, 60일 창 밖·원문 미확보), APT41 클라우드 자격증명 탈취(Aviatrix, 2026년 초, 60일 창 밖·원문 미확보), Mustang Panda HIUPAN/COOLCLIENT 캠페인(2025-06~08, 60일 창 밖), Silver Dragon(Check Point, APT41 연계는 2차 보도 수준). 신규 1차 출처나 신규 구체 IOC는 확보하지 못했습니다.
 
-GTIG 블로그 목록을 재페치한 결과 2026-12-10 PLUME CASTLE 게시물 이후 신규 게시물 없음(11건, 변동 없음). Microsoft 블로그 목록 재페치 결과 전일(2026-12-17) 대비 신규 게시물 없음(최신 게시물은 2026-12-17 "ksmbd" 버그헌팅 글로 China 비관련). 기존에 미검토 상태로 남아 있던 2026-12-14 "Agentic offensive framework used in software supply chain attack affecting hundreds"(AsyncAPI npm 패키지 공급망 침해, M-RED-TEAM v6.4 런타임 "Miasma" 사용)를 금일 신규로 페치해 확인한 결과 China/PRC/APT/Storm 등 국가 귀속 표현이 전혀 없어 반영 제외(개발자 워크스테이션·CI/CD 파이프라인 대상, 행위자 미지정).
+GTIG 블로그 목록을 재페치한 결과 2026-12-10 PLUME CASTLE 게시물 이후 신규 게시물 없음(11건, 변동 없음). Microsoft 블로그 목록 재페치 결과 신규 게시물 2건 확인 — 2026-12-18 "Accelerating the transition to stronger cryptography"·"MDASH helps teams strengthen cryptography in source code", 둘 다 암호화 전환 가이드로 China/위협행위자 비관련. 기존에 미검토 상태로 남아 있던 2026-12-11 "Beyond patching: Protecting your business against AI-enabled attacks like ARTEX"를 금일 신규로 페치해 확인한 결과 ARTEX 프레임워크를 "nation-state actors and cybercriminals" 공용 도구로만 서술하고 China/PRC 등 국가 귀속 표현이 전혀 없어 반영 제외.
 
-신규 벤더 도메인 리치버빌리티 프로브 2건 수행 — www.ic3.gov(AA26-281A 원문), www.dragos.com(Flax Typhoon 블로그) — 둘 다 ENOTFOUND로 세션 네트워크 허용 목록 밖임을 확인.
+신규 벤더 도메인 리치버빌리티 프로브 3건 수행 — www.bleepingcomputer.com, www.darkreading.com, unit42.paloaltonetworks.com — 전부 ENOTFOUND로 세션 네트워크 허용 목록 밖임을 재확인.
 
-## 최근 캠페인 (최근 60일, 2026-10-19~)
+## 최근 캠페인 (최근 60일, 2026-10-20~)
 
 ### PLUME CASTLE(구 UNC6851) — NetScaler·SharePoint 제로데이 경유 FLASHHILL 부트킷 + COLDSTART 메모리상주 프레임워크
 - 귀속: 귀속 미확인 — 원문 인용: "a suspected People's Republic of China (PRC)-nexus cyber espionage cluster PLUME CASTLE (formerly tracked as UNC6851)" (GTIG, 검증). PLA/MSS 명시 없음. Microsoft가 추적하는 Storm-2562와 활동 중첩(원문 명시).
@@ -43,7 +43,7 @@ GTIG 블로그 목록을 재페치한 결과 2026-12-10 PLUME CASTLE 게시물 �
 - 초기 침투: 불명
 - 주요 도구/멀웨어: CAIRN, LEAKY CASTLE, PentAGI
 - 관측 시점: 2026 Q3, 공개 2026-11-16
-- 출처: [GTIG AI Threat Tracker](https://cloud.google.com/blog/topics/threat-intelligence/agentic-threat-activity-crosses-a-significant-threshold) — 2026-11-16 — fetched(금일 재확인)
+- 출처: [GTIG AI Threat Tracker](https://cloud.google.com/blog/topics/threat-intelligence/agentic-threat-activity-crosses-a-significant-threshold) — 2026-11-16 — fetched(이전 실행)
 
 ### CopperDragon(추정 공급자) / SilentDelivery·OceanGate·DarkWire — Sparrow 생태계 기반 3개 클러스터 공급망 추정 ⚠️ (미검증)
 - 귀속: 귀속 미확인 — 검색 결과 종합: "China-nexus intrusion clusters"(재보도, 원문 미확보). PLA/MSS 언급 없음.
@@ -94,9 +94,9 @@ GTIG 블로그 목록을 재페치한 결과 2026-12-10 PLUME CASTLE 게시물 �
 - 제거: 없음(모든 기존 IOC·CVE·그룹은 cumulative 파일에 보존)
 - 승격(미검증→검증): 없음
 - 귀속 변경: 없음
-- 60일 창 변동: 창이 2026-10-18~에서 2026-10-19~로 1일 이동. 현재 반영된 7건 캠페인 모두 2026-10-21 이후 공개·관측이므로 창 내 유지, 제외되는 캠페인 없음
-- 7일 창(🔥) 변동: 7일 창이 2026-12-11~2026-12-18로 이동. PLUME CASTLE(GTIG, 2026-12-10 공개)이 창 밖으로 이동(9일 경과)하여 🔥 해제. 금일 7일 창 내 신규·기존 캠페인 없음(🔥 해당 없음)
-- 비고: GTIG 블로그 목록은 전일 대비 신규 게시물 없음(11건, 변동 없음). Microsoft 블로그 목록도 신규 China 관련 게시물 없음(최신 게시물 2026-12-17 ksmbd 버그헌팅, China 비관련). 기존 미검토였던 Microsoft 2026-12-14 AsyncAPI npm 공급망 침해 글을 금일 신규 페치했으나 China/PRC 귀속 표현 없어 미채택. GTIG AI Threat Tracker(2026-11-16)를 재페치해 재확인한 결과 기존 반영 내용과 일치, 신규 사실 없음. 6개 정기 WebSearch 쿼리 수행 결과 신규 1차 출처나 신규 캠페인 없음 — 노출된 후보 전부 기존 반영 또는 기존 미채택 사유와 동일. 신규 벤더 도메인 리치버빌리티 프로브 2건(www.ic3.gov, www.dragos.com) 모두 ENOTFOUND. WebFetch 6건 수행(성공 4 — GTIG 블로그 목록, Microsoft 블로그 목록, Microsoft AsyncAPI 글, GTIG AI Threat Tracker 재확인 / 실패 2 — www.ic3.gov, www.dragos.com).
+- 60일 창 변동: 창이 2026-10-19~에서 2026-10-20~으로 1일 이동. 현재 반영된 7건 캠페인 모두 2026-10-21 이후 공개·관측이므로 창 내 유지, 제외되는 캠페인 없음(Storm-0940, 공개 2026-10-21, 창 경계값에 근접 — 익일부터 창 밖으로 이동 예정)
+- 7일 창(🔥) 변동: 7일 창이 2026-12-12~2026-12-19로 이동. 금일 7일 창 내 신규·기존 캠페인 없음(🔥 해당 없음)
+- 비고: GTIG 블로그 목록은 전일 대비 신규 게시물 없음(11건, 변동 없음). Microsoft 블로그 목록에서 신규 게시물 2건(2026-12-18, 암호화 전환 가이드) 확인했으나 China/위협행위자 비관련. 기존 미검토였던 Microsoft 2026-12-11 ARTEX 방어 가이드("Beyond patching")를 금일 신규 페치했으나 China/PRC 귀속 표현 없어 미채택. 6개 정기 WebSearch 쿼리 수행 결과 신규 1차 출처나 신규 캠페인 없음 — 노출된 후보 전부 기존 반영 또는 기존 미채택 사유와 동일. 신규 벤더 도메인 리치버빌리티 프로브 3건(www.bleepingcomputer.com, www.darkreading.com, unit42.paloaltonetworks.com) 모두 ENOTFOUND. WebFetch 6건 수행(성공 3 — GTIG 블로그 목록, Microsoft 블로그 목록, Microsoft ARTEX 방어 가이드 / 실패 3 — www.bleepingcomputer.com, www.darkreading.com, unit42.paloaltonetworks.com). 기존 7건 캠페인은 모두 60일 창(2026-10-20~) 내 유지, 신규 캠페인 없음.
 
 ## 차단 운영 포맷 (복붙용)
 
@@ -205,10 +205,10 @@ www.twisinbeth.com
 
 ## 출처
 - [GTIG 블로그 목록](https://cloud.google.com/blog/topics/threat-intelligence) — Google GTIG/Mandiant — 상시 갱신 — fetched(금일, 목록 확인용 — 신규 게시물 없음)
-- [Microsoft Security Blog 목록](https://www.microsoft.com/en-us/security/blog/) — Microsoft — 상시 갱신 — fetched(금일, 목록 확인용 — 신규 China 관련 게시물 없음)
-- [Microsoft — Agentic offensive framework used in software supply chain attack affecting hundreds](https://www.microsoft.com/en-us/security/blog/?p=148725) — Microsoft — 2026-12-14 — fetched(금일 — China 귀속 없음, 미채택)
-- [GTIG AI Threat Tracker — Agentic Threat Activity Crosses a Significant Threshold](https://cloud.google.com/blog/topics/threat-intelligence/agentic-threat-activity-crosses-a-significant-threshold) — Google GTIG — 2026-11-16 — fetched(금일 재확인)
+- [Microsoft Security Blog 목록](https://www.microsoft.com/en-us/security/blog/) — Microsoft — 상시 갱신 — fetched(금일, 목록 확인용 — 신규 게시물 2건, China 비관련)
+- [Microsoft — Beyond patching: Protecting your business against AI-enabled attacks like ARTEX](https://www.microsoft.com/en-us/security/blog/2026/12/11/beyond-patching-protecting-your-business-against-ai-enabled-attacks-like-artex/) — Microsoft — 2026-12-11 — fetched(금일 — China 귀속 없음, 미채택)
 - [GTIG — From Edge Appliances to Fileless Windows Residency: PLUME CASTLE](https://cloud.google.com/blog/topics/threat-intelligence/from-edge-appliances-to-fileless-windows-residency-plume-castle-deploys-flashhill-bootkit-and-coldstart-memory-only-framework) — Google GTIG — 2026-12-10 — fetched(이전 실행)
 - [Microsoft — Storm-0940 uses ARTEX agentic AI, ConnectWise supply chain compromise](https://www.microsoft.com/en-us/security/blog/2026/10/21/storm-0940-uses-artex-agentic-ai-connectwise-supply-chain-compromise/) — Microsoft — 2026-10-21 — fetched(이전 실행)
 - [GTIG/Mandiant — ARTEX and Friends: Enter Agentic Offensive Frameworks](https://cloud.google.com/topics/threat-intelligence/artex-and-friends-enter-agentic-offensive-frameworks) — Google GTIG/Mandiant — 2026-10-30 — fetched(이전 실행)
 - [GTIG — ARMORY CASTLE Exploits vSphere](https://cloud.google.com/blog/topics/threat-intelligence/armory-castle-exploits-vsphere) — Google GTIG — 2026-11-19 — fetched(이전 실행)
+- [GTIG AI Threat Tracker — Agentic Threat Activity Crosses a Significant Threshold](https://cloud.google.com/blog/topics/threat-intelligence/agentic-threat-activity-crosses-a-significant-threshold) — Google GTIG — 2026-11-16 — fetched(이전 실행)
