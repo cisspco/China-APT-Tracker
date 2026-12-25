@@ -1,17 +1,17 @@
-# China State APT Campaign Snapshot — 2026-12-24 UTC
+# China State APT Campaign Snapshot — 2026-12-25 UTC
 
 ## 수집 상태
-- 페치 성공: [GTIG 블로그 목록 페이지](https://cloud.google.com/blog/topics/threat-intelligence)(신규 게시물 확인용, 금일 — 11건, 변동 없음); [Microsoft Security Blog 목록 페이지](https://www.microsoft.com/en-us/security/blog/)(신규 게시물 확인용, 금일 — 신규 게시물 4건 확인, 아래 참조); [Microsoft — "Beyond ARTEX: What CyberStrikeAI Teaches Defenders About Agentic Offensive Frameworks"](https://microsoft.com/en-us/security/blog/2026/12/21/beyond-artex-what-cyberstrikeai-teaches-defenders-about-agentic-offensive-frameworks)(신규 게시물, 2026-12-21 — 본문 확인 결과 China/PRC/PLA/MSS 등 국가 귀속 표현 전혀 없음, "threat actors"로만 서술. CyberStrikeAI/ARTEX/Hounded/HexStrike AI/PentAGI 프레임워크명만 등장, CVE·C2·해시 없음); [Microsoft — "Behind the Prompts: What Agentic Attackers' Own Conversations Reveal"](https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/)(신규 게시물, 2026-12-23 — 본문 확인 결과 "Translated from Chinese"라는 운영자 메시지 번역 주석만 있을 뿐 China/PRC/PLA/MSS에 대한 국가 귀속 서술은 전혀 없어 미채택. 언어는 귀속의 근거가 아님. Storm-0940·Storm-3429는 관련 게시물 제목에만 등장, 본문 서술 없음)
-- 페치 차단(ENOTFOUND, 세션 네트워크 허용 목록 밖): blog.talosintelligence.com(UAT-11473/KeyDrift 검증 승격 신규 시도), www.crowdstrike.com(VAPOR PANDA 검증 승격 재시도)
+- 페치 성공: [GTIG 블로그 목록 페이지](https://cloud.google.com/blog/topics/threat-intelligence)(신규 게시물 확인용, 금일 — 11건, 변동 없음); [Microsoft Security Blog 목록 페이지](https://www.microsoft.com/en-us/security/blog/)(신규 게시물 확인용, 금일 — 신규 게시물 1건 확인, 아래 참조); [Microsoft — "Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access"](https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/)(신규 게시물, 2026-12-22 — 본문 확인 결과 China/PRC/PLA/MSS 등 국가 귀속 표현 전혀 없음. "a designation for the threat actor responsible for this emerging cluster of activity"로만 서술, IP 풀 1개가 홍콩 소재 ASN으로 지오로케이션되나 이는 클라우드 호스팅 IP의 일반적 한계로 저자 자신도 비중의 근거로 서술하지 않음 — 귀속 미채택)
+- 페치 차단(ENOTFOUND, 세션 네트워크 허용 목록 밖): www.scworld.com(Salt Typhoon 주방위군 네트워크 침투 원문 확인 시도, 신규), deepstrike.io(Volt Typhoon 최신 동향 확인 시도, 신규)
 - 검증된 IOC: 신규 0개(누적 도메인 35·IP 60) / 미검증 IOC: 신규 0개(누적 도메인 0·IP 0) / 신규 CVE: 0건(누적 30건, 검증 14/미검증 16)
 
-6개 정기 WebSearch 쿼리(IOC, Typhoon 계열, APT31/40/41, Mustang Panda/i-Soon/Chengdu 404, CISA PRC 권고, PLA 사이버공간부대) 및 GTIG(`site:cloud.google.com`)·Microsoft(`site:microsoft.com`) 사이트 한정 검색을 수행했습니다. 노출된 후보는 전부 기존에 이미 반영되었거나 반복적으로 미채택 처리된 항목과 동일했습니다: Volt Typhoon "Silent Train" 봇넷 재건(Nextgov/CSOonline 재인용, 원문 미확보, 기존 UAT-11473 행에 관련 반영), Salt Typhoon 주방위군 네트워크 침투(SC World, 원문 미확보) 및 아제르바이잔 에너지기업 캠페인(Bitdefender, 60일 창 밖), CISA QTFY 공동권고(2026-08-26, 기존 등재) 및 BRICKSTORM 권고(기존 등재), Mustang Panda 유럽/남아시아 확장 보도(다수, 원문 미확보 또는 60일 창 밖), APT41 해운·물류·자동차 섹터 연계설(Mandiant 재인용, 원문 미확보), USCC 2026 연례보고서 챕터(특정 캠페인·IOC 없는 정책 분석, 미채택), PLA Cyberspace Force 조직개편 일반 서술(특정 캠페인 없음). 신규 1차 출처나 신규 캠페인 없음.
+6개 정기 WebSearch 쿼리(IOC, Typhoon 계열, APT31/40/41, Mustang Panda/i-Soon/Chengdu 404, CISA PRC 권고, PLA 사이버공간부대) 및 GTIG(`site:cloud.google.com`)·Microsoft(`site:microsoft.com`) 사이트 한정 검색을 수행했습니다. 노출된 후보는 전부 기존에 이미 반영되었거나 반복적으로 미채택 처리된 항목과 동일했습니다: Volt Typhoon "Silent Train" 봇넷 재건(Nextgov/SecurityScorecard/The Register 재인용, 원문 미확보, 기존 UAT-11473 행에 관련 반영), Salt Typhoon 주방위군 네트워크 침투(SC World, 금일 원문 신규 시도했으나 ENOTFOUND) 및 아제르바이잔 에너지기업 캠페인(Bitdefender, 60일 창 밖), Flax Typhoon/Dragos 미드스트림 파이프라인 중첩(기존 미채택 사유 동일, 원문 미확보), CISA QTFY 공동권고(2026-08-26, 기존 등재) 및 AA26-281A(기존 Integrity Technology Group 행 반영), Mustang Panda 다수 재보도(60일 창 밖 또는 원문 미확보), APT41 해운·물류·자동차 섹터 연계설(Mandiant 재인용, 원문 미확보), Unit 42 CL-STA-1087(국가배후 서술은 있으나 원문 미확보로 미검증 승격 보류, 신규 등재 없음 — 구체 세부사항 부족), USCC 2026 연례보고서 챕터(특정 캠페인·IOC 없는 정책 분석, 미채택). 신규 1차 출처나 신규 캠페인 없음.
 
-GTIG 블로그 목록을 재페치한 결과 2026-12-10 PLUME CASTLE 게시물 이후 신규 게시물 없음(11건, 변동 없음). Microsoft 블로그 목록 재페치 결과 신규 게시물 4건 확인("Behind the Prompts"(12-23), "Storm-3429 uses AOFs..."(12-22, 관련 게시물 제목에서만 확인·본문 미확보), "Defending against a critical JSON.parse vulnerability in Node.js"(12-22, Node.js 취약점으로 China/위협행위자 무관 즉시 제외), "Beyond ARTEX..."(12-21)) — 이 중 China/PRC 귀속 표현이 있는 게시물은 없어 전부 미채택.
+GTIG 블로그 목록을 재페치한 결과 2026-12-10 PLUME CASTLE 게시물 이후 신규 게시물 없음(11건, 변동 없음). Microsoft 블로그 목록 재페치 결과 신규 게시물 1건 확인(Storm-3429, 2026-12-22) — 본문을 확인했으나 국가 귀속 표현이 전혀 없어 미채택(규칙상 출처가 명시적으로 중국/PRC 국가 배후로 귀속한 경우만 반영 가능, 지오로케이션만으로는 귀속 근거 불충분).
 
-신규 벤더 도메인 리치버빌리티 프로브 2건 수행 — blog.talosintelligence.com(UAT-11473/KeyDrift 검증 승격 신규 시도)·www.crowdstrike.com(VAPOR PANDA 검증 승격 재시도), 둘 다 ENOTFOUND.
+신규 벤더 도메인 리치버빌리티 프로브 2건 수행 — www.scworld.com(Salt Typhoon 주방위군 침투 원문 확인)·deepstrike.io(Volt Typhoon 최신 동향 확인), 둘 다 ENOTFOUND.
 
-## 최근 캠페인 (최근 60일, 2026-10-25~)
+## 최근 캠페인 (최근 60일, 2026-10-26~)
 
 ### PLUME CASTLE(구 UNC6851) — NetScaler·SharePoint 제로데이 경유 FLASHHILL 부트킷 + COLDSTART 메모리상주 프레임워크
 - 귀속: 귀속 미확인 — 원문 인용: "a suspected People's Republic of China (PRC)-nexus cyber espionage cluster PLUME CASTLE (formerly tracked as UNC6851)" (GTIG, 검증). PLA/MSS 명시 없음. Microsoft가 추적하는 Storm-2562와 활동 중첩(원문 명시).
@@ -84,11 +84,11 @@ GTIG 블로그 목록을 재페치한 결과 2026-12-10 PLUME CASTLE 게시물 �
 - 신규 IOC: 없음
 - 신규 CVE: 없음
 - 제거: 없음(모든 기존 IOC·CVE·그룹은 cumulative 파일에 보존)
-- 승격(미검증→검증): 없음(blog.talosintelligence.com·www.crowdstrike.com 신규/재시도 2건 모두 ENOTFOUND로 미성사)
+- 승격(미검증→검증): 없음(www.scworld.com·deepstrike.io 신규 시도 2건 모두 ENOTFOUND로 미성사)
 - 귀속 변경: 없음
-- 60일 창 변동: 창이 2026-10-24~에서 2026-10-25~로 1일 이동. 기존 6건 캠페인 모두 유지(공개일 기준 가장 이른 UAT-11473 2026-10-28·VAPOR PANDA 2026-10-29로 여전히 창 내)
-- 7일 창(🔥) 변동: 7일 창이 2026-12-17~2026-12-24로 이동. 금일 7일 창 내 캠페인 없음(🔥 해당 없음)
-- 비고: GTIG 블로그 목록은 전일 대비 신규 게시물 없음(11건, 변동 없음). Microsoft 블로그 목록에서 신규 게시물 4건을 확인, 이 중 본문을 확보한 2건("Beyond ARTEX", "Behind the Prompts")을 검토한 결과 모두 China/PRC/PLA/MSS 귀속 표현이 전혀 없어 미채택("Behind the Prompts"는 공격자 메시지가 "Translated from Chinese"로 주석되었을 뿐 국가 귀속 서술이 아님 — 언어는 귀속의 근거가 아니므로 미채택). 나머지 2건("Storm-3429...", Node.js 취약점 게시물)은 본문 미확보/China 무관으로 확인만. 6개 정기 WebSearch 쿼리 수행 결과 신규 1차 출처나 신규 캠페인 없음. 신규 벤더 도메인 리치버빌리티 프로브 2건(blog.talosintelligence.com, www.crowdstrike.com) 모두 ENOTFOUND. 기존 6건 캠페인 모두 60일 창(2026-10-25~) 내 유지.
+- 60일 창 변동: 창이 2026-10-25~에서 2026-10-26~으로 1일 이동. 기존 6건 캠페인 모두 유지(공개일 기준 가장 이른 UAT-11473 2026-10-28·VAPOR PANDA 2026-10-29로 여전히 창 내)
+- 7일 창(🔥) 변동: 7일 창이 2026-12-18~2026-12-25로 이동. 금일 7일 창 내 캠페인 없음(🔥 해당 없음)
+- 비고: GTIG 블로그 목록은 전일 대비 신규 게시물 없음(11건, 변동 없음). Microsoft 블로그 목록에서 신규 게시물 1건(Storm-3429, 2026-12-22) 확인, 본문 확인 결과 China/PRC/PLA/MSS 귀속 표현이 전혀 없어 미채택(IP 풀 1개가 홍콩 ASN으로 지오로케이션되나 저자 자신도 이를 귀속 근거로 제시하지 않음 — "cloud-hosted addresses are easy to replace"). 6개 정기 WebSearch 쿼리 수행 결과 신규 1차 출처나 신규 캠페인 없음(Unit 42 CL-STA-1087 국가배후 서술 확인되었으나 원문 미확보 및 세부사항 부족으로 신규 등재 보류). 신규 벤더 도메인 리치버빌리티 프로브 2건(www.scworld.com, deepstrike.io) 모두 ENOTFOUND. 기존 6건 캠페인 모두 60일 창(2026-10-26~) 내 유지.
 
 ## 차단 운영 포맷 (복붙용)
 
@@ -197,11 +197,10 @@ www.twisinbeth.com
 
 ## 출처
 - [GTIG 블로그 목록](https://cloud.google.com/blog/topics/threat-intelligence) — Google GTIG/Mandiant — 상시 갱신 — fetched(금일, 목록 확인용 — 신규 게시물 없음)
-- [Microsoft Security Blog 목록](https://www.microsoft.com/en-us/security/blog/) — Microsoft — 상시 갱신 — fetched(금일, 목록 확인용 — 신규 게시물 4건 발견)
-- [Microsoft — Beyond ARTEX: What CyberStrikeAI Teaches Defenders About Agentic Offensive Frameworks](https://microsoft.com/en-us/security/blog/2026/12/21/beyond-artex-what-cyberstrikeai-teaches-defenders-about-agentic-offensive-frameworks) — Microsoft — 2026-12-21 — fetched(금일, 신규 — 국가 귀속 표현 없어 미채택)
-- [Microsoft — Behind the Prompts: What Agentic Attackers' Own Conversations Reveal](https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/) — Microsoft — 2026-12-23 — fetched(금일, 신규 — "Translated from Chinese" 번역 주석만 있을 뿐 국가 귀속 서술 없어 미채택)
-- blog.talosintelligence.com — Cisco Talos — blocked(ENOTFOUND, 금일 UAT-11473/KeyDrift 검증 승격 신규 시도)
-- www.crowdstrike.com — CrowdStrike — blocked(ENOTFOUND, 금일 VAPOR PANDA 검증 승격 재시도)
+- [Microsoft Security Blog 목록](https://www.microsoft.com/en-us/security/blog/) — Microsoft — 상시 갱신 — fetched(금일, 목록 확인용 — 신규 게시물 1건 발견)
+- [Microsoft — Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access](https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/) — Microsoft — 2026-12-22 — fetched(금일, 신규 — 국가 귀속 표현 없어 미채택)
+- www.scworld.com — SC World — blocked(ENOTFOUND, 금일 Salt Typhoon 주방위군 침투 원문 확인 시도)
+- deepstrike.io — DeepStrike — blocked(ENOTFOUND, 금일 Volt Typhoon 최신 동향 확인 시도)
 - [GTIG — From Edge Appliances to Fileless Windows Residency: PLUME CASTLE](https://cloud.google.com/blog/topics/threat-intelligence/from-edge-appliances-to-fileless-windows-residency-plume-castle-deploys-flashhill-bootkit-and-coldstart-memory-only-framework) — Google GTIG — 2026-12-10 — fetched(이전 실행)
 - [GTIG — ARMORY CASTLE Exploits vSphere](https://cloud.google.com/blog/topics/threat-intelligence/armory-castle-exploits-vsphere) — Google GTIG — 2026-11-19 — fetched(이전 실행)
 - [GTIG AI Threat Tracker — Agentic Threat Activity Crosses a Significant Threshold](https://cloud.google.com/blog/topics/threat-intelligence/agentic-threat-activity-crosses-a-significant-threshold) — Google GTIG — 2026-11-16 — fetched(이전 실행)
